@@ -14,11 +14,419 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-02T19:48:10.978Z",
-  "fetchedAt": "2026-12-02T19:48:10.979Z",
+  "lastUpdated": "2026-12-03T23:22:56.480Z",
+  "fetchedAt": "2026-12-03T23:22:56.480Z",
   "totalPapers": 30,
   "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.04199",
+      "title": "Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do",
+      "authors": [
+        "Yoav Wald",
+        "Xiang Gao",
+        "Sumit Chopra",
+        "Juho Lee",
+        "Rajesh Ranganath"
+      ],
+      "summary": "Modeling interventions that include timing is important in many domains, such as treatments in healthcare and transactions in finance. However, standard next-token predictors, typically implemented using transformers, do not naturally support altering the timing of specific future events. We develop Competing Event Models (CEMs), autoregressive world models for events in irregular time: once trained on observational data, a CEM can simulate trajectories under any intervention that can be carried",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.04199v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04199v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comments": "38 pages, 6 figures, NeruIPS 2026",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.04091",
+      "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+      "authors": [
+        "Paul Banahan",
+        "Prateek Mathur",
+        "Molly Godson Treacy",
+        "Edward McDermott",
+        "David Caldwell",
+        "Eimear Kyle",
+        "Aonghus Lawlor",
+        "Peter MacMahon"
+      ],
+      "summary": "Synthetic MRI generated from CT has potential value in emergency spine imaging, where MRI access may be delayed or constrained. However, evaluation of CT-to-MRI translation commonly relies on cohort-level quantitative metrics and aggregate reader scores, which may obscure clinically important failures in individual patients or local anatomical regions. This is especially problematic in suspected Cauda Equina Syndrome, where reliability depends on faithful depiction of the vertebral canal and pat",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.04091v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04091v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "Accepted for publication in the First International Workshop on Multidisciplinary Evaluation and Translation in Imaging and Surgery (MÉTIS 2026), held in conjunction with MIUA 2026, Dublin, Ireland",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.04033",
+      "title": "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals",
+      "authors": [
+        "Sebastian Ibarra",
+        "Iratxe Moya",
+        "Carlos Martín-Isla",
+        "Fotios Avgoustidis",
+        "Alessandro Catanese",
+        "Antonio Mariscal Martínez",
+        "Luís Martí Bonmatí",
+        "Gloria Ribas Despuig",
+        "Xavier Bargalló",
+        "Santiago Frid",
+        "Sergi Ganau",
+        "Marcos Costilla",
+        "Javier del Riego",
+        "Mariona Quintana",
+        "Karim Lekadir"
+      ],
+      "summary": "Predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC) from pre-treatment breast MRI remains challenging, with reported AUCs of 0.55-0.86 and limited cross-centre validation. Using the FUTURE-ES network, we present a fully automatic federated pipeline deployed across four Spanish hospitals: Hospital Clínic Barcelona (HCB), Hospital Universitari La Fe (HULAFE), Parc Taulí (TAULI), and Germans Trias i Pujol (IGTP). Built on an in-house federated learning platform, the sy",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.04033v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04033v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "4 pages, 2 figures. Accepted at SIPAIM 2026, Lima, Peru",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03972",
+      "title": "The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA",
+      "authors": [
+        "Burak Kilicarslan"
+      ],
+      "summary": "CT-SpatialVQA showed that eight 3D medical vision-language models (VLMs) answer at most 44% of 9,077 spatial questions about chest CT. We ask how much of such a score needs information from the CT itself, rather than general medical knowledge. We ran a general-purpose multimodal large language model (LLM), Claude Opus 5.5, in two ways: Opus blind, which sees only the question text, and the Opus reader, which opens each volume through a small viewer. On 2,270 questions from 405 volumes, one three",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03972v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03972v1",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "10 pages, 6 figures, 4 tables. Code available from the author on request",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03914",
+      "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+      "authors": [
+        "Waseem AlShikh"
+      ],
+      "summary": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live API evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user's instructions without flagging the ch",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03914v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03914v1",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.SE"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03846",
+      "title": "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity",
+      "authors": [
+        "Thomas Gosney",
+        "Marios Impraimakis"
+      ],
+      "summary": "The artificial intelligence introduction to signal processing is constrained by the scarcity of labelled data, particularly for gait analysis which has a great impact in bio-measurement and progressive neurological conditions such as Parkinson's disease. Synthetic data augmentation, in which artificial training samples are generated to expand the effective dataset, offers a route around this constraint. This study develops a novel gait multi-conditional Wasserstein generative adversarial network",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03846v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03846v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SP",
+        "q-bio.QM"
+      ],
+      "comments": "27 pages, 12 figures. Accepted manuscript published in Measurement Science and Technology",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03803",
+      "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+      "authors": [
+        "Han Wu",
+        "Hongyu Chen",
+        "Hongyan Zhang"
+      ],
+      "summary": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change. Existing Video-LLMs, long-context VLMs, and retrieval-based memory systems remain limited ",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03803v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03803v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "31 pages, including the technical supplement",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03745",
+      "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
+      "authors": [
+        "Tu-Phuong Mai",
+        "Phuong-Anh Chu",
+        "Minh-Ha H. Le",
+        "Duc-Luong Tran",
+        "Duy-Cat Can",
+        "Oliver Y. Chén",
+        "Hoang-Quynh Le"
+      ],
+      "summary": "Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection and timely intervention. However, this faces several challenges. First, most social media posts are unlabeled or sparsely annotated, limiting supervised learning. Second, posts contain a complex temporal and conversational dynamics, making it difficult to capture transitions in depressive states. To address these issues, we propose CARE, a longitudin",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03745v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03745v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comments": "Preprint version (prior to peer review). The updated version has been accepted for publication in Data Mining and Knowledge Discovery (DMKD), Special Issue on Knowledge Discovery from Graphs",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03678",
+      "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
+      "authors": [
+        "Hamza Jasim",
+        "Zangir Iklassov",
+        "Yutong Xie",
+        "Ian Reid"
+      ],
+      "summary": "Medical imaging offers dozens of generic, biomedical and specialist foundation models, and no single one is best on every modality, task or image. Existing routers pick one model per domain, or mix every expert through one fixed gate. We introduce HealthRouter, a router that decides for each image which collection of models to run and how to weight them, without task or modality labels at test time. HealthRouter scores candidate collections by their estimated likelihood on similar training image",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03678v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03678v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "60 pages including appendix, 11 figures. Code, results and data release: https://github.com/Zangir/healthrouter",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03664",
+      "title": "Automated Platelet Subpopulation Analysis Using Deep Learning and Stability-Aware Clustering: Preliminary Study in Hemodialysis Patients",
+      "authors": [
+        "Michael Selasi Dzamesi-Fiagbenu",
+        "Aras Yurtman",
+        "Mandy Degasperi",
+        "Alexandre Rousseau",
+        "Anh Ho",
+        "Serge Treille",
+        "Bernard Gosselin",
+        "Anne-Sophie Bridoux",
+        "Karim Zouaoui Boudjeltia"
+      ],
+      "summary": "Structural abnormalities of platelets, visible in microscopy images, could serve as biomarkers. Existing studies quantify such abnormalities with automated image analysis, but treat each subject's platelets as a single population, which may hide clinically relevant differences confined to subpopulations. To address this, we present a new stability-aware framework that discovers platelet subpopulations in phase-contrast microscopy images without using the diagnosis. The framework segments platele",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03664v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03664v1",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03658",
+      "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
+      "authors": [
+        "Nadhir Hassen",
+        "Zhen Zhang",
+        "Johan Verjans"
+      ],
+      "summary": "Probabilistic time series forecasting, essential in domains like healthcare and neuroscience, requires models capable of capturing uncertainty and intricate temporal dependencies. While deep learning has advanced forecasting, generating calibrated probability distributions over continuous future values remains challenging. We introduce Temporal Generative Flow Networks (Temporal GFNs), adapting Generative Flow Networks (GFNs) - a powerful framework for generating compositional objects - to this ",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03658v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03658v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "NeurIPS 2025 (camera-ready version). 41 pages including appendix",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03656",
+      "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+      "authors": [
+        "Zihao Chen",
+        "Frédéric Li",
+        "Falco Lentzsch",
+        "Miho Ohsaki",
+        "Marcin Grzegorzek",
+        "Kimiaki Shirahama"
+      ],
+      "summary": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training dat",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03656v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03656v1",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "comments": "29 pages (11 for the main manuscript + references, 18 for the Supplementary Materials) 13 figures (3 in the main manuscript, 10 in the Supplementary Materials)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03627",
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "authors": [
+        "Zhenyu He",
+        "Xihao Piao",
+        "Lingwei Zhu",
+        "Zheng Chen"
+      ],
+      "summary": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about where these decisions fail. Here we introduce VerioBench to assess workflow selection and failure recovery in 290 human-reviewed cases derived from 66 public Snakemake workflows. Decisions are tested in fixed contexts with reviewed answers withheld. Across five agent configurations, none identified th",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03627v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03627v1",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "comments": "15 pages, 5 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03551",
+      "title": "A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits",
+      "authors": [
+        "M. Amin Yazdi"
+      ],
+      "summary": "Longitudinal laboratory and diabetes-clinic records from Iran are not available for independent research. We describe a synthetic cohort generated from the records of a clinical laboratory and a diabetes clinic covering 2012 to 2025. Edition 1 contains 194,745 synthetic patient histories, of which 12,456 carry a structured diabetes-clinic profile with medicines, vital signs, visit questions and clinical risk scores. Sequential conditional tree models generated the laboratory histories and a sepa",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03551v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03551v1",
+      "categories": [
+        "cs.DB",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.03549",
+      "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+      "authors": [
+        "Simhaa T T"
+      ],
+      "summary": "A classifier trained on time series from one person, device or operating condition often performs worse on another. Domain adaptation addresses this problem, but its measured benefit depends on how the input data are prepared. This study examines a preprocessing convention in the released AdaTime benchmark and related implementations: each test file is standardised using its own mean and standard deviation. These statistics use the entire unlabelled test set, even when the model is trained only ",
+      "published": "2026-12-02",
+      "publishedDate": {
+        "iso": "2026-12-02",
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.03549v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03549v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comments": "41 pages, 8 figures. Code and results: https://github.com/Simhaatt/domain-adaption",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.02395",
       "title": "Long-Term Risks of Risk-Based Allocation",
@@ -460,522 +868,6 @@
         "cs.AI"
       ],
       "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34781",
-      "title": "Comparative Study of Deep Learning Architectures for Brain Tumour Classification",
-      "authors": [
-        "Prisha Gupta",
-        "Pradeep Kumar Gupta"
-      ],
-      "summary": "Accurate and early classification of brain tumours from magnetic resonance imaging (MRI) is essential for treatment planning, yet many published deep learning studies are trained and tested on small, single-source datasets, reporting accuracies that may not hold outside these datasets. This study compares six deep learning architectures for four-class classification (healthy, meningioma, glioma and pituitary tumour): a baseline convolutional neural network (CNN), an attention-based CNN, ShuffleN",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34781v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34781v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34739",
-      "title": "Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models",
-      "authors": [
-        "Ajmain Istiak Apon",
-        "Md Mehedi Hasan",
-        "Sejuti Rahman"
-      ],
-      "summary": "World models are evaluated by predicting future observations from actions. These evaluations assume that actions are prepared the same way as during training, but an unchecked mismatch can make a model appear less accurate than it is. We audit this assumption in Navigation World Models (NWM) and find three interacting differences between its training and rollout code. Correcting the inputs, without retraining, reduces mean visual prediction error by 42%, measured with DreamSim on the RECON navig",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34739v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34739v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "comments": "26 pages, 8 figures, 10 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34721",
-      "title": "Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities",
-      "authors": [
-        "Vo Minh Khoi Nguyen",
-        "Dat Tien Chung",
-        "Quang Minh Khoa Le",
-        "Duc Khang Nguyen",
-        "Le Thien Phuc Nguyen",
-        "Hoang Thien Nguyen",
-        "Minh Huu Nhat Le",
-        "Phat K. Huynh",
-        "Cuong Tuan Nguyen",
-        "Thanh Huy Nguyen",
-        "Ulas Bagci"
-      ],
-      "summary": "Alzheimer's disease is diagnosed from clinical, biospecimen and imaging evidence, but few patients undergo every test. Because these modalities are complementary, a missing one has many plausible values. Most existing methods leave it out or train on one estimate, so their classifier never sees its other values, and the estimate is never checked against the diagnosis. We address both gaps with on-policy distillation: the model fills in the missing modalities itself, and teachers with information",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34721v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34721v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "11 pages, 3 figures, 4 tables. Submitted to IEEE Transactions on Medical Imaging",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34618",
-      "title": "Automated Batch-Variable Selection for ComBat-Based Radiomic Harmonization",
-      "authors": [
-        "Jose Lozano-Montoya",
-        "Gemma Urbanos",
-        "Carmen Prieto-de-la-Lastra",
-        "Emilio Soria-Olivas",
-        "Ana Jimenez-Pastor"
-      ],
-      "summary": "ComBat harmonizes multicentre radiomic features, but batch variables are usually chosen manually, without a standardized criterion across image acquisition parameters. We propose ParsiComBat, which selects acquisition parameters for ComBat, balancing batch-effect removal against feature-structure preservation and abstaining when technical variation is negligible. ParsiComBat ranks candidate acquisition parameters by batch effect, filters redundancy, and scores sequential ComBat corrections. We e",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34618v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34618v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "18 pages, 5 figures and 4 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34575",
-      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-      "authors": [
-        "Sage-Med Team",
-        ":",
-        "Ming Hu",
-        "Cheng Tang",
-        "Wei Li",
-        "Rongbin Li",
-        "Feilong Tang",
-        "Junru Hu",
-        "Hongze Zhu",
-        "Qiujuan Yan",
-        "Huanze Tang",
-        "Shaocong Wei",
-        "Siyuan Yan",
-        "Min Cen",
-        "Zhongxing Xu",
-        "Zhonghua Wang",
-        "Lie Ju",
-        "Zhen Yu",
-        "Wenjie Li",
-        "Shiyan Su",
-        "Jing Hao",
-        "Jingyong Liang",
-        "Diping Song",
-        "Fang Yan",
-        "Chenglong Ma",
-        "Junzhi Ning",
-        "Haochen Xue",
-        "Zanting Ye",
-        "Chenrun Wang",
-        "Jinjie Wei",
-        "Yi Xin",
-        "Jianghan Shen",
-        "Siqi Luo",
-        "Jiyao Liu",
-        "Huidong Xie",
-        "Jun Zhao",
-        "Rulin Zhou",
-        "Longquan Jiang",
-        "Ziyan Huang",
-        "Ying Chen",
-        "Hanxiao Zhang",
-        "Junyang Wu",
-        "Mouxiao Bian",
-        "Jiashi Lin",
-        "Chenyu Wang",
-        "Qi Qin",
-        "Jie Huang",
-        "Yiling Zhou",
-        "Jiawei Chen",
-        "Kefan Wang",
-        "Jingjing Hua",
-        "Yaoyu Liu",
-        "Huihui Xu",
-        "Tianbin Li",
-        "Jin Ye",
-        "Ziyang Chen",
-        "Shujian Gao",
-        "Zilin Lu",
-        "Jiangtao Yan",
-        "Changkai Ji",
-        "Wenhao Tang",
-        "Xinyi Zeng",
-        "Yuxing Chen",
-        "Hongwei Yang",
-        "Rongzhao Zhang",
-        "Jinru Ding",
-        "Yingcheng Wu",
-        "Zhenfei Yin",
-        "Jinzhe Li",
-        "Lu Lu",
-        "Yun Zhong",
-        "Zhishan Lin",
-        "Bingli Wang",
-        "Xiaohan Ren",
-        "Jianmin Qian",
-        "Penghao Zhao",
-        "Zhongbo Tian",
-        "Zhenbang Zhou",
-        "Peiling Dai",
-        "Mengjing Zhao",
-        "Jingyu Zheng",
-        "Pinan Liu",
-        "Shiwei Li",
-        "Victoria Mar",
-        "Cristina Vico-Alonso",
-        "Qiang Wu",
-        "Xianming Liu",
-        "Lingtong Huang",
-        "Dili Song",
-        "Minghui Zhang",
-        "Wenlong Zhang",
-        "Qipeng Guo",
-        "Yuqiang Li",
-        "Nanqing Dong",
-        "Yun Gu",
-        "Qi Duan",
-        "Hongliang Ren",
-        "Hongming Shan",
-        "Yin Xie",
-        "Xiang An",
-        "Benyou Wang",
-        "Yueming Su",
-        "Yefeng Zheng",
-        "Zongyuan Ge",
-        "Chun-Mei Feng",
-        "Jie Xu",
-        "Yu Qiao",
-        "Junjun He",
-        "Yirong Chen"
-      ],
-      "summary": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34575v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34575v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "101 pages",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34539",
-      "title": "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages",
-      "authors": [
-        "Samah Fodeh",
-        "Sreeraj Ramachandran",
-        "Ganesh Puthiaraju",
-        "Sarah Schellhorn"
-      ],
-      "summary": "Objectives: Patient portal messages provide invaluable information about communication dynamics between patients and healthcare providers, but extracting it manually is labor-intensive. We developed and evaluated EPPC-CARE, an automated framework for identifying communication behaviors together with the supporting text for each classification. Materials and Methods: From 867 messages, we obtained 5,516 reference standard annotations. Each annotation is a triplet of communication-related text (sp",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34539v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34539v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "comments": "31 pages, 3 figures, 14 tables (includes Appendix / Supplementary Material)",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34493",
-      "title": "Auditing Identity and Timing Signals in Operational Logs",
-      "authors": [
-        "Andrew Hendel"
-      ],
-      "summary": "Models that predict events from operational logs, such as sepsis in ICU records or failures in hard drives, can score well by recognizing which patient or drive a record came from, or when it was recorded, instead of predicting the event. I introduce two simple audits that measure how much of this information a dataset carries before any event-prediction model is trained, and apply them to seven public datasets in six domains. One asks whether a classifier can tell that two records came from the",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34493v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34493v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "28 pages. Supplementary code and results included. WhoWhen library: https://github.com/mojolearn/whowhen",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34310",
-      "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
-      "authors": [
-        "Kanhaiya Lal Chaurasiya",
-        "Vaskar Halder",
-        "Prajyot Patil",
-        "Gaurav Navnath Shinde",
-        "Debashish Das",
-        "Akshay Joshi"
-      ],
-      "summary": "The inverse problem of identifying spatially varying material properties of heterogeneous solids using experimentally available displacement fields and boundary reaction forces alone remains challenging. Being able to characterize heterogeneous and graded solids would be advantageous in the design and manufacturing of functionally graded materials and composites. Additionally, an efficient technique for identifying heterogeneous material properties from in vivo measurements would be useful in bi",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34310v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34310v1",
-      "categories": [
-        "cs.LG",
-        "cond-mat.mtrl-sci",
-        "math.PR",
-        "physics.comp-ph"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34258",
-      "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
-      "authors": [
-        "Yaser Kord",
-        "Moritz Hess"
-      ],
-      "summary": "Simulating clinical time series necessitates temporal realism, calibration that preserves model integrity, and privacy transparency. We present a train-only, constrained language-model pipeline that factorizes generation. A compact GPT-style language model learns cross-biomarker co-occurrence through quantile tokens, and temporal directions are enforced by 3x3 per-biomarker Markov transitions fit on TRAIN, allowing dynamics to be audited. We fit a monotone quantile map (QMap) on TRAIN only (SYN(",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34258v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34258v1",
-      "categories": [
-        "cs.LG",
-        "cs.CR"
-      ],
-      "comments": "Preprint (pre-review version, 6 pages, 2 figures). Accepted at SECURE AI4H@AAAI 2026, Singapore. Extended version to appear in Springer CCIS vol. 3004 (2027): https://link.springer.com/book/9789819239238",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34250",
-      "title": "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents",
-      "authors": [
-        "Jingjing Hua",
-        "Shaocong Wei",
-        "Jianghan Shen",
-        "Junzhi Ning",
-        "Min Cen",
-        "Cheng Tang",
-        "Ziyan Huang",
-        "Jiepeng Li",
-        "Fengshuo Liu",
-        "Kangkun Mao",
-        "Mouxiao Bian",
-        "Yirong Chen",
-        "Ming Hu",
-        "Jiyao Liu"
-      ],
-      "summary": "Large language model (LLM) agents increasingly use skills to access domain knowledge and complete real-world tasks. We observe that even when a skill specifies the rules and procedures needed for a task, agents may fail to apply them effectively during autonomous execution, a phenomenon we call skill Enable But Underuse (EBU). This issue is particularly consequential in medical tasks, where overlooking a single critical constraint can yield a plausible but incorrect result. To evaluate and addre",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34250v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34250v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "comments": "42 pages,including appendices",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34247",
-      "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
-      "authors": [
-        "Pui Chung Siu",
-        "Yuan Liang",
-        "Claudia Cabrera",
-        "Mani Mudaliar",
-        "Arkaitz Zubiaga"
-      ],
-      "summary": "AI systems increasingly help decide which drug targets enter costly clinical trials. We recast each target-disease hypothesis as a dated event, the pair's first clinical trial. This lets us test whether a language model can forecast such events after its training cutoff, rather than recall events before it. We rebuild a dated biomedical knowledge graph as it stood at the end of each year from 2020 up to its newest version. We then ask six open language models, with and without this graph, which ",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34247v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34247v1",
-      "categories": [
-        "cs.AI",
-        "q-bio.QM"
-      ],
-      "comments": "14 pages, 7 figures, 5 tables. Accepted at the NeurIPS 2026 Workshop on AI for Drug Discovery: Bridging the Translation Gap (AI4DD). Code and data: https://github.com/jackysiupuichung/forecast-or-know",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34230",
-      "title": "Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation",
-      "authors": [
-        "Chibike Ugbam",
-        "Muhammad Bilal",
-        "Jia Wu",
-        "Shafaq Murad",
-        "Rizwan Qureshi",
-        "Hazrat Ali"
-      ],
-      "summary": "Deep learning models for prostate MRI segmentation often struggle to generalize when trained on limited heterogeneous data, leading to boundary errors and over-segmentation. We present an augmentation framework using mask-conditioned synthetic and diverse T2-weighted MRI volumes to improve boundary precision and reduce over-segmentation. We employ a 2.5D weakly mask-conditioned denoising diffusion probabilistic model (DDPM) via channel concatenation. The diffusion model conditions on stacks of a",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34230v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34230v1",
-      "categories": [
-        "eess.IV",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "comments": "15 pages, preprint",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34169",
-      "title": "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia",
-      "authors": [
-        "Zijian Kang",
-        "Bingbing Lin",
-        "Jinglei Ni",
-        "Meifang Tian",
-        "Wai Ting Siok",
-        "Jia Huang",
-        "Nizhuan Wang"
-      ],
-      "summary": "Post-stroke aphasia is clinically heterogeneous, and conventional classifications may not capture differences in brain functional organisation. We tested whether resting-state and task-based functional near-infrared spectroscopy (fNIRS) could identify neurophysiological subgroups alongside clinical assessment.Seventy-nine patients underwent unsupervised clustering using three fNIRS feature views: resting-state activity and connectivity, language-task activation, and rest-to-task connectivity rec",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34169v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34169v1",
-      "categories": [
-        "q-bio.NC",
-        "cs.AI"
-      ],
-      "comments": "30 pages, 4 tables, 7 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34166",
-      "title": "Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful",
-      "authors": [
-        "Gadi Naveh",
-        "Amit Miller",
-        "Gal Keinan"
-      ],
-      "summary": "Single-cell-informed deconvolution provides cell-type-resolved features for clinical bulk RNA cohorts. Most existing methods predict the proportions $π_k$ of the $K$ constituent cell types (CTs). Fewer predict cell-type-specific expression (CTSE) $μ_{kg}$ of gene $g$ in CT $k$, which can capture cell states that proportions miss, but recent benchmarks find it much harder. We explain this gap with closed-form accuracy bounds. For CTSE, we derive an $R^2$ ceiling for per-gene linear estimators. Fo",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34166v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34166v1",
-      "categories": [
-        "cs.LG",
-        "q-bio.QM",
-        "stat.ML"
-      ],
-      "comments": "Accepted at the NeurIPS 2026 Workshop on AI for Drug Discovery (AI4DD). 5 pages main text, 28 pages total",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2611.34152",
-      "title": "Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning",
-      "authors": [
-        "Luoxi Zhang",
-        "Tianyi Tan",
-        "Jiawei Liu",
-        "Xingyu Zeng",
-        "Min Yang",
-        "Shiwen Ni"
-      ],
-      "summary": "Multimodal large language models (MLLMs) excel at static visual understanding and are increasingly applied to spatial planning, where a model interprets a visual layout and outputs an action sequence to reach a goal. Grid games are a common testbed for this ability because their rules are explicit and a solver can verify every move. Yet existing benchmarks mostly report end-to-end success rates, which hide whether a failure stems from visual perception, rule application, or multi-step planning. ",
-      "published": "2026-11-25",
-      "publishedDate": {
-        "iso": "2026-11-25",
-        "year": 2026,
-        "month": 11,
-        "day": 25
-      },
-      "arxivUrl": "http://arxiv.org/abs/2611.34152v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.34152v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "31 pages, 32 figures, 29 tables. Code: https://github.com/suat-llm/GridProbe",
       "arxivVersion": "v1"
     }
   ]

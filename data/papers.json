@@ -14,11 +14,439 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-07T05:53:42.135Z",
-  "fetchedAt": "2026-12-07T05:53:42.135Z",
+  "lastUpdated": "2026-12-08T09:33:08.460Z",
+  "fetchedAt": "2026-12-08T09:33:08.460Z",
   "totalPapers": 30,
   "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.11687",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11687v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11687v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comments": "10 pages, 4 figures, 3 tables. Code and demo: https://amir-aghdam.github.io/MedNav/",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11664",
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "authors": [
+        "Jayanth Shreekumar",
+        "Sabine Brunswicker"
+      ],
+      "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly dete",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11664v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11664v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11648",
+      "title": "BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI",
+      "authors": [
+        "Amir Aghdam",
+        "Nikolaos Mouchtouris",
+        "Kevin Hines",
+        "Mahdi Alizadeh"
+      ],
+      "summary": "The structural connectome (SC) is a graph of white-matter connections between atlas-defined brain regions. It is altered across neurological and psychiatric disorders, making it a promising biomarker. Diffusion MRI (dMRI) with tractography is the only non-invasive way to estimate the SC in vivo, yet dMRI is prone to motion and acquisition artifacts and often omitted from routine clinical protocols. T1-weighted (T1w) MRI is acquired almost universally. Connectome analysis therefore remains inacce",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11648v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11648v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "10 pages, 5 figures, 7 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11642",
+      "title": "Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "authors": [
+        "Alexander Möllers",
+        "Marvin Sextro",
+        "Cornelius Böhm",
+        "Ari Angelo",
+        "Christina Embacher",
+        "Marija Pezer",
+        "Recepcan Adigüzel",
+        "Suhas Pandhe",
+        "Sophie Laturnus",
+        "Rosemarie Krupar",
+        "Kai Standvoss",
+        "Timo Milbich",
+        "Gerrit Erdmann",
+        "Roman Schulte-Sasse",
+        "Klaus-Robert Müller",
+        "Verena Aumiller",
+        "Maximilian Alber",
+        "Frederick Klauschen",
+        "Simon Schallenberg",
+        "Lukas Ruff"
+      ],
+      "summary": "H&amp;E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11642v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11642v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11625",
+      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+      "authors": [
+        "Amir Asiaee",
+        "Siyuan Ma",
+        "Hirak Sarkar"
+      ],
+      "summary": "Spatial omics links neighboring cells to molecular responses, but prevailing analyses conflate neighborhood composition with cellular activity. We introduce SpatialCausal, an open-source framework for spatial transcriptomics, protein imaging, and RNA-protein co-assays that distinguishes changes in neighboring-cell state at fixed composition from replacement of one cell type by another. It combines spatially buffered cross-fitting, block-aware uncertainty, overlap diagnostics, contamination contr",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11625v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11625v1",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "comments": "25 pages, 6 main figures, 3 Extended Data figures. Code and reproducible walkthroughs at https://github.com/AsiaeeLab/spatialcausal",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11592",
+      "title": "LLM agents refine a single-site water model",
+      "authors": [
+        "Alexander Zhao",
+        "Achuth Chandrasekhar",
+        "Dariush M. Heiranian",
+        "Amir Barati Farimani"
+      ],
+      "summary": "Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial te",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11592v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11592v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11579",
+      "title": "Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points",
+      "authors": [
+        "Behrooz Mamandipoor",
+        "Martin Krause",
+        "Brian H. Park",
+        "Isabella Shen",
+        "Rodney A. Gabriel"
+      ],
+      "summary": "Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient record. We investigated whether self-supervised representations of patient history could provide reusable predictive information at three inpatient decision points: hospital admission, intensive care unit (ICU) admission, and hospital discharge. In this retrospective study, we analyzed 546,028 hospital admissions from 223,452 patients using MIMIC-IV and MIMIC-CXR. We pre",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11579v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11579v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11466",
+      "title": "Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search",
+      "authors": [
+        "Anamika Lochab",
+        "Sheshera Mysore",
+        "Maks Cegielski-Johnson",
+        "Sydney Graham",
+        "Ruqi Zhang",
+        "Zinan Lin",
+        "Sihao Chen",
+        "Longqi Yang"
+      ],
+      "summary": "Differentially private (DP) synthetic text enables data sharing and LLM development on private data while providing a formal privacy guarantee to data owners. A rich line of work has developed algorithms for DP computations and data synthesis, and practitioners carefully construct data synthesis pipelines to maximize the utility of synthesized data while satisfying a \"privacy budget\". Expectedly, no single synthesis method results in the best data for the diverse applications and domains practit",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11466v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11466v1",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11450",
+      "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+      "authors": [
+        "Joongyeub Yeo",
+        "Christopher T. Symons"
+      ],
+      "summary": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operat",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11450v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11450v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comments": "To appear in the 40th Conference on Neural Information Processing Systems (NeurIPS 2026) Workshop: PTA: From Pretrained Representations to Acting Agents",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11437",
+      "title": "Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions",
+      "authors": [
+        "Youssef Mohamed",
+        "Imran Razzak",
+        "Xiuying Chen"
+      ],
+      "summary": "Misread handwritten prescriptions harm patients, yet no one has measured against an expert standard whether vision-language models (VLMs) can read them, meaning recover a complete, structured medication order rather than a transcript of the ink. We present Rosheta: 2,000 real handwritten Egyptian prescriptions (6,651 medication items, 89% Arabic-English code-switched) with pharmacist-verified gold annotations and validated field-specific scoring. We evaluate 20 open and closed VLMs against three",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11437v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11437v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11421",
+      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
+      "authors": [
+        "Yulong Ao",
+        "Qingliang Zhang",
+        "Weitao Li",
+        "Ke Yang",
+        "Yufeng Yang",
+        "Shaopu Song",
+        "Da Chen",
+        "Xingyi Han",
+        "Shun Yao",
+        "Xingchuan Gu",
+        "Yuze Wenren",
+        "Zhenhua Fan",
+        "Xiangjun Song",
+        "Zihang Ma",
+        "Gengxin Li",
+        "Songlin Li",
+        "Mingliang Tao",
+        "Huiyang Li",
+        "Lai Yuan",
+        "Xunhao Lai",
+        "Haohai Sun",
+        "Pengyu Zhao"
+      ],
+      "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to shorten step time. Disconnected workload, framework, and hardware measurements further hide whether slowdowns stem from load skew, execution stalls, or hardware faults. Existing tools sit at two extremes: kernel tracers are too heavy for continuous production use and lack end-to-end dependency context",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11421v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11421v1",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "comments": "38 pages, 13 figures, 6 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11417",
+      "title": "PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians",
+      "authors": [
+        "Zhifeng Wang",
+        "Long Peng",
+        "Xingyue Zhao",
+        "Chenyang Zhu",
+        "Kai Xu",
+        "Renjiao Yi"
+      ],
+      "summary": "Magnetic resonance imaging (MRI) is crucial for clinical diagnosis. However, scan time and hardware constraints often result in low-resolution or anisotropic acquisitions, limiting the detection of fine anatomical structures and subtle lesions. Existing super-resolution methods are designed for fixed magnification factors, thereby limiting their ability to support arbitrary-scale image reconstruction. Implicit neural representations partially relax this constraint but often require high inferenc",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11417v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11417v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11371",
+      "title": "TRACE-Mel: a training-free multi-evidence AI framework for explainable and auditable melanoma assessment",
+      "authors": [
+        "Ping-Cheng Ku",
+        "Wei-Lun Huang",
+        "Giuseppe Argenziano",
+        "Davood Tashayyod",
+        "Mehran Armand"
+      ],
+      "summary": "Existing melanoma classification systems often output a malignancy score without transparent supporting evidence for clinical review. In this work, we propose TRACE-Mel (Training-free Reconciliation Across Complementary Evidence for Melanoma), a framework combining dermoscopic descriptions, quantitative lesion measurements, retrieved similar cases, and pretrained classifier predictions. A local language model combines these sources into a diagnostic assessment and grounded explanation. We retros",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11371v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11371v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "27 pages, 6 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11284",
+      "title": "What Remains After Retraction? Evidence Withdrawal in Medical VLMs",
+      "authors": [
+        "Avinash Goutham Aluguvelly"
+      ],
+      "summary": "Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a vision-language model to the behaviour it shows without that evidence. Using chest radiography as the test bed, we evaluate four models (Qwen2.5-VL-7B, MedGemma-4B, GPT-4.1, GPT-5.5) on 388 VinDr-CXR images under seven conversation conditions. Each model first reads an image with a refer",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11284v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11284v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "9 pages, 2 figures, 4 tables. Accepted for oral presentation at the NeurIPS 2026 Med-Reasoner Workshop",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.11233",
+      "title": "Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation",
+      "authors": [
+        "Alankar Agarwal",
+        "Yann Favennec",
+        "Christophe Josset",
+        "Nicolas Baudin",
+        "Debarghya Banerjee",
+        "Anass Nouri",
+        "Nesrin Mansouri",
+        "Romain Bourcier",
+        "Laurence Rouet",
+        "Florent Autrusseau"
+      ],
+      "summary": "Although AI-based tools are already available -and quite effective- to assist neuroradiologists in aneurysm detection, predicting aneurysm formation, growth, and potential rupture remains a major challenge. Computational fluid dynamics (CFD) provides valuable insights into the hemodynamic conditions within aneurysms, particularly the stresses exerted on the arterial wall, which may help clinicians assess the risk of aneurysm progression. However, CFD simulations are computationally expensive and",
+      "published": "2026-12-07",
+      "publishedDate": {
+        "iso": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.11233v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.11233v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.07929",
       "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
@@ -422,452 +850,6 @@
         "cs.RO"
       ],
       "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.06297",
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "authors": [
-        "Mingfei Chen",
-        "Amrita Mazumdar",
-        "Elie Aljalbout",
-        "Alperen Degirmenci",
-        "Shengze Wang",
-        "Claudia D'Arpino",
-        "Christian Jacobsen",
-        "Yashraj Narang",
-        "Eli Shlizerman",
-        "Shalini De Mello",
-        "Koki Nagano"
-      ],
-      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natu",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.06297v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.06297v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.HC"
-      ],
-      "comments": "Project website: https://research.nvidia.com/labs/amri/projects/RoboLINE",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.06157",
-      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-      "authors": [
-        "Zhihao Tang",
-        "Chao Li",
-        "Jun Zhao"
-      ],
-      "summary": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their inte",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.06157v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.06157v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "10 pages, 3 figures, 5 tables (including Appendix Table A1)",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.06081",
-      "title": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
-      "authors": [
-        "Joonhyuk Cho",
-        "Chaoyi Zhao",
-        "Andrew W. Lo"
-      ],
-      "summary": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-q",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.06081v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.06081v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "Preprint",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.06078",
-      "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
-      "authors": [
-        "Umang Malik",
-        "Sohil Bhagat",
-        "Mayank Kumar",
-        "Shuvi Shrivastava",
-        "Suhana Bedi",
-        "Aditya Narayan"
-      ],
-      "summary": "Agent benchmarks in healthcare have focused largely on clinical work, yet much of what lets a practice treat and bill its patients is administrative. We introduce HealthOpsBench, 40 administrative tasks from US outpatient neurology built from de-identified records of real practices: 6 prior authorizations by fax, 13 by payer portal, 12 claim decisions and 9 referral intakes. To finish a task, an agent must find and reconcile evidence across visit notes, administrative notes, scanned documents an",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.06078v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.06078v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "comments": "29 pages, 8 figures. Project page: https://kairosagents.ai/research/healthopsbench",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05996",
-      "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
-      "authors": [
-        "Deepak Kumar Jain"
-      ],
-      "summary": "Language-model agents can propose operational fixes, but a plausible proposal is not authorization to change a production service. This article describes SAFE-IR, an open source Java and Spring Boot prototype that separates remediation proposals from a deterministic gate, Evidence-Constrained Remediation Authorization (ECRA). A rule-based or locally hosted Ollama proposer suggests an action; ECRA allows it, denies it, or holds it for human approval based on telemetry completeness, corroborating ",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05996v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05996v1",
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "comments": "Open-source implementation, experimental evidence, and reproducibility artifacts are available at https://github.com/deepakjain0812/safe-ir. Preprint: https://doi.org/10.5281/zenodo.24372409",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05882",
-      "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
-      "authors": [
-        "Mingyu Zhang",
-        "Yan Li",
-        "Yanjie Chen",
-        "Siyuan Chen",
-        "Tianxi Tan",
-        "Yuxiang Wu",
-        "Mohan Chen",
-        "Tianhao Cai",
-        "Bowen Ma",
-        "Youbin He",
-        "Kexuan Zhou",
-        "Jiaxin Li",
-        "Cewu Lu",
-        "Yong-Lu Li"
-      ],
-      "summary": "As frontier models become increasingly capable agents, how far can they adapt through interaction when task demands or world dynamics change? Existing benchmarks reveal both progress and limitations, but scores on familiar tasks alone do not distinguish strategy reuse from adaptation through interaction. To probe this distinction, we introduce CounterPlay, an interaction benchmark of 615 tasks across 108 video games. Its diagnostic subset pairs changes to mechanics, goals, and constraints within",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05882v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05882v1",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05874",
-      "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
-      "authors": [
-        "Shuming Jiang",
-        "Hao Xie",
-        "Xiandong Li",
-        "Zheng Zhang",
-        "Yiyi Yao",
-        "Feng Tang",
-        "Siyu Chen",
-        "Yujin Wang",
-        "Luning Wang",
-        "Shiao Xie",
-        "Jin Bu",
-        "Bo Yuan"
-      ],
-      "summary": "Skin diseases are common, and patients often assess skin lesions themselves before deciding whether to seek medical care. We frame this initial assessment as a set of closed-ended questions about a dermatological photograph, each requiring an answer together with an associated confidence. In this work, we present Cutivis, the first decision model specialized for dermatology. It is obtained by further post-training JEV-27B-VL, a decision model built on the Qwen3.8-27B backbone. For each user-subm",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05874v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05874v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "comments": "14 pages, 5 figures, 6 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05836",
-      "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
-      "authors": [
-        "Xing Gao",
-        "Jiantong Chen",
-        "Zihou Zhu",
-        "Yude Zou",
-        "Xinyu Li",
-        "Yifei Yao",
-        "Shuai Wang",
-        "Zhaoyang Lyu",
-        "Jiafei Cao",
-        "Jianming Ma",
-        "Guanbo Jiao",
-        "Yukai Wang",
-        "Jian Mao",
-        "Kaixu Chen",
-        "Xinyu Lian",
-        "Shengxin Zhang",
-        "Dong Wang",
-        "Dongzhan Zhou",
-        "Ning Gao",
-        "Haoxiang Ma",
-        "Ningyu Yan",
-        "Bin Zhao",
-        "Weinan Zhang",
-        "Chunhua Shen"
-      ],
-      "summary": "Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint. We therefore introduce a 20-task dual-arm simulation benchmark, called WET-OP Bench, which couples manipulation with evolving experimental states. Tasks are organized around laboratory operations composed of shared atomic manipulation skills, spanning basic operations and experimental procedures of varying horizons. Task-specific d",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05836v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05836v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05792",
-      "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
-      "authors": [
-        "Shreyoshi Ghosh",
-        "Brayden Abo",
-        "Samantha Kleinberg"
-      ],
-      "summary": "Accurately recording dietary intake is vital for consumer health and nutritional epidemiology. Studies often use surveys or recalls to track dietary intake, but image-based logs are popular among consumers due to their low user burden. However, food photos have a fundamental limitation that has not been addressed: many nutritionally important details are not visible in images, such as sweeteners added to coffee, ingredients blended into smoothies, or customizations like gluten-free bread. To add",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05792v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05792v1",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05758",
-      "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
-      "authors": [
-        "Christoph Trattner",
-        "Tobias Jovial Wessel",
-        "Yelyzaveta Lysova",
-        "Alain Starke"
-      ],
-      "summary": "Asking people to judge for themselves before they see an AI answer is a common proposal for keeping users in control of AI-assisted decisions. We tested whether this sequence also leaves people better able to judge without the AI afterwards. In a two-session online experiment on health-claim verification, 552 participants practised ten claims with one of three interfaces: an AI answer shown before their judgement (answer-first), the same answer shown only after they had examined the evidence and",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05758v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05758v1",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "comments": "12 pages, 3 figures, submitted to the HumaneLLM workshop 2027, in conjunction with the ACM IUI 2027 conference",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05724",
-      "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
-      "authors": [
-        "Daniele Molino",
-        "Camillo Maria Caruso",
-        "Filippo Ruffini",
-        "Valerio Guarrasi",
-        "Paolo Soda"
-      ],
-      "summary": "Reconstructing a three-dimensional computed tomography from a pair of two-dimensional chest radiographs could bring volumetric information to low-cost, point-of-care settings. However, the problem is severely ill-posed, and existing methods trained under pixel-fidelity objectives tend to yield blurry, anatomically generic volumes. We present GeXCo, a latent diffusion framework whose conditioning encoder is a self-supervised world model pretrained with a joint-embedding predictive objective: a vi",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05724v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05724v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05702",
-      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
-      "authors": [
-        "Junjie Wang",
-        "Yawen Wang",
-        "Mengzhuo Chen",
-        "Xiaofei Xie",
-        "Chunyang Chen",
-        "Fangwen Mu",
-        "Zhe Liu",
-        "Qing Wang"
-      ],
-      "summary": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and repair. This survey reviews trajectory analysis for failure attribution and system enhancement in LLM agents. We examine 55 papers published between early 2025 and April 2026 across software engineering",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05702v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05702v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "comments": "Accepted by TSE 2026",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05696",
-      "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
-      "authors": [
-        "Giulia Foroni",
-        "Olivier Humbert",
-        "Marco Lorenzi"
-      ],
-      "summary": "Prior elicitation from large language models offers a scalable alternative to expert driven Bayesian workflow, but no existing framework offers formal guarantees that elicited knowledge will not degrade downstream Bayesian inference. We introduce Sequentially Verified Prior Elicitation (SVIPE), an agentic framework in which a Querying Agent, an Expert Agent, and a Verifier Agent interact in a closed loop: each knowledge claim generated by the Expert Agent must pass a calibrated evidence threshol",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05696v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05696v1",
-      "categories": [
-        "cs.LG",
-        "q-bio.QM",
-        "stat.ME"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05687",
-      "title": "Search Pathology Diagnosis for Automated Discovery",
-      "authors": [
-        "Alistair Cheong Liang Chuen",
-        "Zerui Chen",
-        "Soham Raychaudhuri",
-        "Seungone Kim",
-        "Young-Jun Lee",
-        "Dongyeop Kang"
-      ],
-      "summary": "Automated Discovery Systems (ADSes) search for solution artifacts that optimize a task-specific metric. They are usually compared on the score of their best artifact, which reveals little about pathologies in the search. Reading the search trace can motivate targeted fixes and explain whether a change helped. We therefore introduce the provenance hypergraph, a system-agnostic abstraction for ADS search traces. A node is a generated solution; a directed hyperedge points from a set of prior soluti",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05687v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05687v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG",
-        "cs.NE"
-      ],
-      "comments": "Accepted at three NeurIPS 2026 workshops: Managing Agents that Manage Agents (oral), Interpreting Agent Behavior, and New in Machine Learning. Code: https://github.com/adsinspector",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.05651",
-      "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
-      "authors": [
-        "Linus Schilpp",
-        "Angelo Jovin Yamachui Sitcheu",
-        "Thomas Lautenschlager",
-        "Leonard Saur",
-        "Nils Friederich",
-        "Ralf Mikut",
-        "Stephan Allgeier"
-      ],
-      "summary": "Self-supervised foundation models for biomedical imaging are typically trained with non-sequential objectives that encourage invariance between augmented crops or predict missing content within a limited spatial resolution or range. This paradigm can be limiting for biomedical images, where diagnostically relevant structure often depends on relationships across widely different spatial extents and resolutions. We investigate sequential, action-conditioned prediction as an alternative self-superv",
-      "published": "2026-12-03",
-      "publishedDate": {
-        "iso": "2026-12-03",
-        "year": 2026,
-        "month": 12,
-        "day": 3
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.05651v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.05651v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "16 pages, 4 figures, 2 tables. This version differs from the published proceedings paper only in layout and the added corresponding-author contact. Code is available at https://github.com/lischilpp/seq-jepa-dense",
       "arxivVersion": "v1"
     }
   ]

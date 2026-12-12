@@ -14,11 +14,438 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-11T13:21:02.969Z",
-  "fetchedAt": "2026-12-11T13:21:02.969Z",
+  "lastUpdated": "2026-12-12T13:25:55.235Z",
+  "fetchedAt": "2026-12-12T13:25:55.235Z",
   "totalPapers": 30,
-  "newPapers": 0,
+  "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.17326",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "authors": [
+        "Nataliya Kosmyna",
+        "Eugene Hauptmann",
+        "Diane Balallo",
+        "Pattie Maes"
+      ],
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or ",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17326v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17326v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "comments": "29 pages, 4 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17321",
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "authors": [
+        "Rebecca Farina",
+        "Allen Goodman",
+        "Nikita Makarov",
+        "Clara Fannjiang"
+      ],
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for t",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17321v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17321v1",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "comments": "55 pages, 10 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17275",
+      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+      "authors": [
+        "Susanne Weber",
+        "Clemens Schächter",
+        "Sibylle Frase",
+        "Emiel van den Hoven",
+        "Martin Wolkewitz",
+        "Dieter A. Häring",
+        "Harald Binder",
+        "Heinz Wiendl"
+      ],
+      "summary": "Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions but cannot show which states the data support and which partition a continuum. To locate discrete structure in disease trajectories, we introduce Discreteness Profiling by Guided Perturbation (dPRO). dPRO refits a state model to random subsets and guided subsets enriched for state-like trajectories. Discrete states should recur in",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17275v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17275v1",
+      "categories": [
+        "stat.ME",
+        "q-bio.QM"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17230",
+      "title": "Weight Space Misfolding",
+      "authors": [
+        "Chris von Csefalvay",
+        "Pranav Doma",
+        "Achyuthan Unni Krishnan",
+        "Tamas Foldi"
+      ],
+      "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein m",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17230v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17230v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17152",
+      "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
+      "authors": [
+        "Hoon Cho",
+        "Emily Black"
+      ],
+      "summary": "Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that show up as out-of-distribution (OOD) values, potentially leading to incorrect diagnoses or other impactful decisions. In this work, we study (1) how well LLMs flag OOD inputs and (2) how such inputs influence predictions. We introduce a controlled perturbation framework for measuring the effects of OOD inputs, and define metrics",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17152v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17152v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17121",
+      "title": "When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs",
+      "authors": [
+        "Ruiqi Liu",
+        "Yanlan Kang",
+        "William Cheng-Chung Chu"
+      ],
+      "summary": "Whether one medical term can stand for another depends on the reading a passage supports. We formalize substitution on a specified reading, distinguish ontological collapse (conflating referents) from qualification erasure (dropping source conditions), and show how one exact link expands reachability in a terminology graph. We audit seven language-model checkpoints on links between the World Health Organization's traditional Chinese medicine terminology and Medical Subject Headings (MeSH). Of 11",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17121v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17121v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17076",
+      "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
+      "authors": [
+        "Amira Bellali",
+        "Mamadou Keita",
+        "Abdessamad AitElCadi",
+        "Mohamed Amine Boudia",
+        "Smail Niar",
+        "Hamza Ouarnoughi"
+      ],
+      "summary": "Lithium-ion batteries are central to the electrification of transportation, making reliable State-of-Health (SOH) monitoring an economic and safety imperative for electric-vehicle Battery Management Systems (BMS). However, SOH estimation remains challenging due to limited validation on heterogeneous data, difficulty capturing both local patterns and long-term degradation dependencies, and the lack of reliable uncertainty estimates. We propose BEM-SOH, a bidirectional evidential Mamba network tha",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17076v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17076v1",
+      "categories": [
+        "cs.AI",
+        "eess.SP"
+      ],
+      "comments": "5 pages, 2 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.17051",
+      "title": "Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model",
+      "authors": [
+        "Jibin Joseph"
+      ],
+      "summary": "An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm resolver. A source grounded benchmark was constructed from official drug listings and labels. The com",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.17051v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.17051v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comments": "8 pages, 6 figures, 3 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16976",
+      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+      "authors": [
+        "Xinheng Lyu",
+        "Wenting Chen",
+        "Junjie Zhou",
+        "Meidan Ding",
+        "Le Lu",
+        "Sen Yang",
+        "Xiangjian He",
+        "Linlin Shen"
+      ],
+      "summary": "Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&amp;E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. I",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16976v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16976v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "Accepted at AAAI 2027",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16963",
+      "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding",
+      "authors": [
+        "Bodong Du",
+        "Bowen Liu",
+        "Xinpeng Ding",
+        "Xiaomeng Li"
+      ],
+      "summary": "Long medical video QA requires an MLLM to first locate sparse evidence in a full, untrimmed procedure and then ground an answer in it. This search is inherently coarse-to-fine: relevant clinical events are temporally sparse, while subtle findings may be visible in only a few frames within a relevant interval. We present MedHorizon-SAGE, a framework inspired by clinical video review. The SAGE Sampler first localizes question-relevant evidence units and then refines informative frames within each ",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16963v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16963v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16947",
+      "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+      "authors": [
+        "Mengchen Zhao",
+        "Shuoran Jiang",
+        "Yang Yang",
+        "Xiangping Wu",
+        "Mushi Liu",
+        "Huiyuan Guo",
+        "Fen Yang",
+        "Qingcai Chen"
+      ],
+      "summary": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into three progressively challenging task families: explicit knowledge mining, implicit knowledge exploitati",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16947v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16947v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comments": "17 pages, 5 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16945",
+      "title": "DataGEMS - Next Generation Intelligent Dataset Search",
+      "authors": [
+        "Sihem Amer Yahia",
+        "Beatriz Flamia Azevedo",
+        "Beatrice Amico",
+        "Bianca Benelli",
+        "Antonis Bezes",
+        "Sarab Boussouar",
+        "Zoé Chevallier",
+        "Carlo Combi",
+        "Jonathan Fürst",
+        "Thora Hagen",
+        "Paweł Kamocki",
+        "George Katsogiannis-Meimarakis",
+        "Vassiliki Kotroni",
+        "Georgia Koutrika",
+        "Eleni Petra",
+        "Gabriel A. Leite",
+        "Matteo Lissandrini",
+        "Silviu Maniu",
+        "Niccolò Marastoni",
+        "Krzysztof Natalicz",
+        "Farhad Nooralahzadeh",
+        "Themis Palpanas",
+        "Giorgos Papanikos",
+        "Lucas Peirone",
+        "Ana I. Pereira",
+        "Elisa Quintarelli",
+        "Yanlin Qi",
+        "Fabio Scherrer",
+        "Friedemann Schwenkreis",
+        "Sophia Sideri",
+        "Tania Silva",
+        "Mike Xydas",
+        "Kurt Stockinger"
+      ],
+      "summary": "Data is an asset that spurs innovation, drives decision making, improves operations and impacts science, environment, health, energy, education, industry, and society in general. Nevertheless, the expanding sea of data remains mostly unexplored and underutilized. The EU-funded DataGEMS project aims to change that by offering a next-generation dataset discovery and management ecosystem that will provide algorithms to make datasets discoverable, combinable and explorable. We introduce the main arc",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16945v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16945v1",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "comments": "16 pages, 7 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16910",
+      "title": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+      "authors": [
+        "Jeet Bandhu Lahiri",
+        "Siddharth Panwar"
+      ],
+      "summary": "Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $η$, an ABX discriminability index computed on the frozen pretrained encoder with real EEG. Two independent windows of one patient in one state are compared with a third in which one clinical meaning is changed by a known amount in natural units: the b",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16910v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16910v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "comments": "24 pages, 3 figures, 4 tables. Code: https://github.com/jeetblahiri/eeg-ness-eta",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16802",
+      "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+      "authors": [
+        "Yingying Huang",
+        "Zirui Gong",
+        "Jianting Ning",
+        "Min Luo",
+        "Zongyang Zhang",
+        "Leo Yu Zhang"
+      ],
+      "summary": "Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients. However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data. Unlike images, clinical records are often represented as high-dimensional, sparse, and discrete multi-hot vectors. The unique discrete nature of this data ma",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16802v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16802v1",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "comments": "10 pages, 12 figures. Accepted at AAAI 2027",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.16769",
+      "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+      "authors": [
+        "Ariel Guerra-Adames",
+        "Marta Avalos",
+        "Océane Doremus",
+        "Cedric Gil-Jardine",
+        "Emmanuel Lagarde",
+        "Jean-Michel Loubès"
+      ],
+      "summary": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattr",
+      "published": "2026-12-10",
+      "publishedDate": {
+        "iso": "2026-12-10",
+        "year": 2026,
+        "month": 12,
+        "day": 10
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.16769v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.16769v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "Accepted at AAAI AISI 2027",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.11687",
       "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
@@ -443,411 +870,6 @@
       "pdfUrl": "https://arxiv.org/pdf/2612.11233v1",
       "categories": [
         "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07929",
-      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-      "authors": [
-        "Jinrui Fang",
-        "Mingke Tian",
-        "Zijie Liu",
-        "Zihao Zhu",
-        "Zhiwen Fan",
-        "Ying Ding",
-        "Song Wang",
-        "Gengwei Zhang",
-        "Tianlong Chen"
-      ],
-      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the adaptation of pretrained motion features for Unified Parkinson's Disease Rating Scale (UPDRS) gait-score prediction. B",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07929v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07929v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "10 pages, 2 figures, 4 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07894",
-      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "authors": [
-        "Jungwon Choi",
-        "Juho Lee"
-      ],
-      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07894v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07894v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "comments": "Accepted to NeurIPS 2026",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07882",
-      "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
-      "authors": [
-        "Sumaiya Islam",
-        "Md Arid Hasan",
-        "Sharifa Sultana"
-      ],
-      "summary": "Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. These sources describe different kinds of evidence and cannot be interpreted as interchangeable treatment claims. We present BanglaMedKG, an integrated knowledge graph that connects 1,390 plant records to compound occurrences, ChEMBL bioactivity targets, disease associations, and literature-curated traditional uses. The expanded graph con",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07882v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07882v1",
-      "categories": [
-        "cs.HC",
-        "q-bio.QM"
-      ],
-      "comments": "13 pages, 4 figures, 3 tables. Interactive explorer: https://sumayabee.github.io/banglamedkg-explorer/",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07865",
-      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
-      "authors": [
-        "Albert Dorador",
-        "Christophe Pérignon",
-        "Flore Sentenac"
-      ],
-      "summary": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI with inherently interpretable models. However, the substantial predictive gains recently achieved by frontier models, such as tabular foundation models, have increased the performance cost of relying exclusively on inherentl",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07865v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07865v1",
-      "categories": [
-        "cs.LG",
-        "cs.CY"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07771",
-      "title": "Agent One Technical Report",
-      "authors": [
-        "Trinidad Monreal",
-        "Paula Riba",
-        "Hernán Chaves",
-        "Diego Fernández Slezak",
-        "Mauricio F. Farez"
-      ],
-      "summary": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Each module separates image analysis from report drafting. Deep learning models first detect, localize,",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07771v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07771v1",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "comments": "65 pages, technical report",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07594",
-      "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
-      "authors": [
-        "Jingkai Lin",
-        "Mingyu Chen",
-        "Xiaofen Xing",
-        "Liankai Huang",
-        "Lin Wang",
-        "Xiangmin Xu"
-      ],
-      "summary": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from p",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07594v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07594v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07580",
-      "title": "Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models",
-      "authors": [
-        "Pablo Wasinger",
-        "Belén Götz",
-        "Gastón Castro"
-      ],
-      "summary": "A world model that plans in a learned latent space relies on two representations: the latent its encoder produces from a frame (encoded) and the latent its predictor produces for a candidate plan (predicted). When the world changes and planning fails, task success alone does not say which of the two stopped serving the planner. We propose a five-step procedure for JEPA world models that take images as input and learn a dynamics: (1)~apply a controlled shift of appearance, of dynamics or of both;",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07580v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07580v1",
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "comments": "InterpScience Workshop at NeurIPS 2026, camera-ready, 17 pages",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07555",
-      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
-      "authors": [
-        "Ahmad Mohammadi",
-        "Ivan Habernal"
-      ],
-      "summary": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07555v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07555v1",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07479",
-      "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
-      "authors": [
-        "Xiangyu Zheng",
-        "Jiayi He",
-        "Jiaming Deng",
-        "Hao Liu",
-        "Zewen Sun",
-        "Yun Li",
-        "Jun Wang",
-        "Jing Zhao",
-        "Yongqiang Tang",
-        "Xiuyuan Chen"
-      ],
-      "summary": "Medical decisions often require comparing several plausible actions for the same patient. We evaluated Jev using three benchmarks: MedMCQA (Indian medical entrance examinations), MedQA (medical licensing questions from the United States and mainland China), and GAPS-NSCLC-preview (guideline-based clinical scenarios). Jev achieved 84.9-90.2% accuracy across the three examination collections. Reordering answer options had little effect on accuracy, whereas replacing the correct option with \"All ot",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07479v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07479v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07443",
-      "title": "Learning Individualized Dose Rules from Delayed Outcomes with Auxiliary Guidance",
-      "authors": [
-        "Kuancheng Ye",
-        "Hanwen Ye",
-        "Annie Qu"
-      ],
-      "summary": "Learning individualized doses is difficult when the primary outcome appears after several decisions. Frequent auxiliary measurements add information but can favor doses suboptimal for the primary outcome. We ask when they help or hurt and what a primary-fitted critic adds. The learners share a localized continuous-dose loss with window-reward, auxiliary-reward, or critic-guided weights. The target is a primary working value over observed histories, not a deployed policy's return. With fixed weig",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07443v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07443v1",
-      "categories": [
-        "stat.ME",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "comments": "100 pages including supplementary materials, 8 figures, 21 tables. Code: https://github.com/YYKKCC-kevin/DASH",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07385",
-      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
-      "authors": [
-        "Asbjørn Munk",
-        "Stefano Cerri",
-        "Jakob Ambsdorf",
-        "Daniel Penchev",
-        "Pablo Rocamora García",
-        "Sebastian Nørgaard Llambias",
-        "Michael Eriksen Benros",
-        "Juan Eugenio Iglesias",
-        "Mads Nielsen"
-      ],
-      "summary": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale overcomes this trade-off. We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution. Across 30 tasks, BIG-FOMO outperforms 15 existing methods in overall rank and achieves state-of-the-art performance on bo",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07385v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07385v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "32 pages, 4 main figures and 7 Extended Data figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07373",
-      "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
-      "authors": [
-        "Pedro R. Tomas",
-        "Tomás Dias",
-        "Marco Neto",
-        "Luis Rosa",
-        "Jorge Proença",
-        "Tiago Cruz"
-      ],
-      "summary": "This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-time log ingestion, root cause ranking based on graph correlations and anomaly signals, and LLM-assisted reasoning to support human-in-the-loop diagnosis and operational control. Through a unified dashboard, users can inspect logs, visualise environment topology, and perform pod-level RCA without ",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07373v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07373v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "3 pages; demo paper accepted at IEEE/IFIP NOMS 2026",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07357",
-      "title": "OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring",
-      "authors": [
-        "Zhuoxuan Huang",
-        "Huigui Yan",
-        "Yingpeng Du",
-        "Dianlong You",
-        "Haiyang Geng",
-        "Zhu Sun"
-      ],
-      "summary": "Mental-health monitoring uses sensor behavioral data to infer users' mental-health states and support timely intervention. As these data arrive continuously and their links to mental-health states may change, online learning is better suited to timely personalization than conventional fixed offline methods. However, online personalized mental-health monitoring faces a low-evidence personalization dilemma: new users have only limited personal data, making reliable personalization difficult. To al",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07357v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07357v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "Accepted by KDD 2027 AI4Science Track",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07352",
-      "title": "Embedding Metagenomes via Parameter-Efficient Fine-Tuning",
-      "authors": [
-        "Theo Karaboghossian",
-        "Yann Chevaleyre",
-        "Kaiyuan Gong",
-        "Jean-Daniel Zucker"
-      ],
-      "summary": "Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal from organisms absent from those databases and from sub-species and gene-level structure. We propose what is, to our knowledge, the first end-to-end embedding of a whole metagenome, not pooled from per-read embeddings: each metagenome's reads define a masked language modeling task, and the weights",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07352v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07352v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "9 pages, 2 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.07329",
-      "title": "GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity",
-      "authors": [
-        "Damián Benasco",
-        "Abián Torres",
-        "David Rodriguez-Cianca",
-        "Pablo Lanillos"
-      ],
-      "summary": "Generating full-body gait that reflects Parkinson's disease severity is challenging due to its heterogeneity and the complex underlying causes. Moreover, clinical motion datasets are small and imbalanced. We present GaitDiffusion, a generative model for synthesizing full-body pathological gait conditioned on an ambulatory medical scale, i.e., the Unified Parkinson's Disease Rating Scale. GaitDiffusion is a two-stage latent diffusion framework, where i) a convolutional variational autoencoder com",
-      "published": "2026-12-04",
-      "publishedDate": {
-        "iso": "2026-12-04",
-        "year": 2026,
-        "month": 12,
-        "day": 4
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.07329v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.07329v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
       ],
       "comments": "",
       "arxivVersion": "v1"

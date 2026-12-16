@@ -14,11 +14,469 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-15T18:00:21.728Z",
-  "fetchedAt": "2026-12-15T18:00:21.728Z",
+  "lastUpdated": "2026-12-16T10:51:33.572Z",
+  "fetchedAt": "2026-12-16T10:51:33.572Z",
   "totalPapers": 30,
-  "newPapers": 0,
+  "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.25099",
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Keying Lyu",
+        "Anas H. Alzahrani"
+      ],
+      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independ",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.25099v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.25099v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "18 pages, 2 figures, 8 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.25079",
+      "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+      "authors": [
+        "Yuxuan Bao",
+        "Xingyue Zhang",
+        "Mars Liyao Gao",
+        "J. Nathan Kutz"
+      ],
+      "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machine learning requires scale-resolved evaluation and scale-aware design. The squared normalized RMSE is exactly an energy-weighted average of the errors in each ba",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.25079v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.25079v1",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "math.DS"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24920",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "authors": [
+        "Atul Dev",
+        "Shivank Garg",
+        "Gaurav Kumar Nayak"
+      ],
+      "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning required for operational decision-making. Recent evaluations on benchmarks like GeoBench-VLM highlight",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24920v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24920v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "36 pages, 13 figures, 13 tables. Published in TMLR 2026. Project page: https://atulgithub2.github.io/GeoScoutAgent/",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24876",
+      "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+      "authors": [
+        "Haoyang Zeng",
+        "Qichen Li",
+        "Kimia Ramezan",
+        "Shenghan Wen",
+        "Nona Rajabi",
+        "Robert J. Thomas",
+        "M. Brandon Westover",
+        "Samaneh Nasiri"
+      ],
+      "summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnostic, multimodal, multitask model that scores sleep at high temporal resolution. From raw EEG, EOG, and",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24876v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24876v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "13 pages, 3 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24873",
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "authors": [
+        "Chen Jin",
+        "Kexin Xu",
+        "Hossein A. Rahmani",
+        "Mozhgan Saeidi",
+        "Colleen McGregor",
+        "Chloe Hyun-Jung Lee",
+        "David Fawkner-Corbett",
+        "Chaeeun Lee",
+        "Meng Zhou",
+        "Liqun Zhao",
+        "Jamie Albert Park",
+        "Yishu Malhotra",
+        "Amrutha Saseendran",
+        "Emine Yilmaz",
+        "Dino Oglic",
+        "Tom Diethe",
+        "Chris Rands",
+        "Sergio Arredondo",
+        "Greet De Baets",
+        "Daniel Muthas",
+        "Daniel J. B. Marks",
+        "Daniel C. Alexander",
+        "Mihaela van der Schaar",
+        "Agne Antanaviciute",
+        "Ryutaro Tanno",
+        "Philip Teare"
+      ],
+      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrec",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24873v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24873v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "Project page at https://astrazeneca.github.io/dime-web/",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24852",
+      "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+      "authors": [
+        "Ivana Ragusa",
+        "Pasquale Vitale",
+        "Lorenzo Rettori",
+        "Laura Fiorini",
+        "Antonio Ferritto",
+        "Stefania D'Agostini",
+        "Manuele Bonaccorsi",
+        "Erika Rovini",
+        "Filippo Cavallo"
+      ],
+      "summary": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserv",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24852v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24852v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.SE",
+        "eess.SY"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24762",
+      "title": "Benchmarking vision-language models for surgical action anticipation",
+      "authors": [
+        "Feng Chen",
+        "Konstantinos Vilouras",
+        "Justicia Kyeremeh",
+        "Yuyang Xue",
+        "Analía Cabello Cano",
+        "Madhav Agarwal",
+        "Junyu Yan",
+        "Steven McDonagh",
+        "Yonghang Jiang",
+        "Danial Kahani",
+        "Patricia Connolly",
+        "Asimina Kazakidi",
+        "Xichun Luo",
+        "Grant D. Stewart",
+        "Wenmiao Shu",
+        "Sotirios A. Tsaftaris"
+      ],
+      "summary": "Vision-language models (VLMs) are increasingly explored for intraoperative assistance, yet whether they can reliably anticipate the next surgical action remains unclear. We introduce STABench, to our knowledge the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from preceding video frames and workflow history. It comprises 7,120 examples from laparoscopic cholecystectomy and robot-assisted radical prostatectomy videos, constructed from t",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24762v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24762v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24496",
+      "title": "Vision-Language Instruction Tuning for Potato Blight Classification: From Label-Blind Observation to Differential Reasoning",
+      "authors": [
+        "Haseeb Mehmood",
+        "Mourad Oussalah",
+        "Giorgia Del Cioppo",
+        "Kristiina Himanen"
+      ],
+      "summary": "Pretrained vision-language models can be adapted to classify potato leaf images using image-diagnosis pairs. We test whether adding generated visual observations to those pairs improves Early Blight versus Late Blight classification. We fine-tuned Gemma 4 26-a4b, Mistral Small 3.1 24B, and Qwen3.8-27B with diagnosis-only targets and with label-blind structured observations plus diagnosis. All six runs used the same image partitions and diagnosis prompt. On 466 held-out images, diagnosis-only acc",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24496v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24496v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24493",
+      "title": "Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation",
+      "authors": [
+        "Renchu Guan",
+        "Kai Zhang",
+        "Yongrui Huang",
+        "Haoye Ma",
+        "Wei Pang",
+        "Fausto Giunchiglia",
+        "Xiaosong Han",
+        "Xiaoyue Feng",
+        "Yonghao Liu"
+      ],
+      "summary": "Hypergraph few-shot learning has attracted increasing attention for its ability to exploit higher-order relational structures under limited labeled data. Despite recent advances in hypergraph neural networks, several challenges remain. Existing approaches often rely on message passing in two stages without explicitly modeling propagation risks at the vertex--hyperedge incidence level. With scarce vertex labels, it is therefore difficult to determine how individual incidences should contribute to",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24493v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24493v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24409",
+      "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
+      "authors": [
+        "Zeji Li",
+        "Minxuan Hu",
+        "Linfeng He",
+        "Lucas Qingyang Fang",
+        "Shen You",
+        "Zhongshen Li",
+        "Luyang Cai",
+        "Pengxu Zhu",
+        "Liang Xu",
+        "Wenxin Zhang",
+        "Junkai Ji",
+        "Ka-Chun Wong"
+      ],
+      "summary": "Driven by the surge of pre-training paradigms, time-series foundation models have achieved promising performance across different tasks and exhibited remarkable adaptability with limited samples. However, dedicated foundation model development for non-stationary industrial signals remains in a nascent stage, particularly in rotating machinery fault diagnosis, which is vital to averting unplanned downtime and ensuring operational safety. This development is fundamentally constrained by triple bot",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24409v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24409v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "Accepted at AAAI 2027",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24339",
+      "title": "SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment",
+      "authors": [
+        "Jeehyo Jeon",
+        "Sangho Lee",
+        "Yerim Kim",
+        "Joon Seo",
+        "Hyeonji Go",
+        "Kyoung Hee Choi",
+        "Saeim Yoo",
+        "Seong Yeon Park",
+        "Hye Jin Choi",
+        "Jungho Ahn",
+        "Jee Hyun Kim",
+        "Susik Yoon"
+      ],
+      "summary": "Semen analysis serves as the primary diagnostic tool for male infertility, yet the core task of sperm morphology assessment remains a significant clinical bottleneck. Current practices rely on labor-intensive manual screening based on the qualitative WHO strict morphology criteria, which is inherently prone to observer variability and inefficient for large-scale analysis. Existing automated methods fall short of clinical deployment, primarily because they rely on oversimplified, pre-cropped, and",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24339v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24339v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "12 pages, 5 figures. Extended version of the paper accepted to AAAI 2027, Special Track on AI for Social Impact (AISI)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24215",
+      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
+      "authors": [
+        "Federico Cocchi",
+        "Virginia Negri",
+        "Brayan Impata"
+      ],
+      "summary": "Grounded multimodal systems presuppose that the evidence they consume is mutually supporting--that visual and textual elements describing the same entity agree. Verifying that this holds is a fundamental challenge in any domain where structured metadata accompanies visual content, from e-commerce product pages and digital publishing to medical imaging catalogs. We study the problem in e-commerce, where product images, titles, bullet points, and descriptions must remain mutually consistent at sca",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24215v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24215v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "16 pages, 5 figures, 10 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24164",
+      "title": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+      "authors": [
+        "Zheyu Wang",
+        "Yuyang Miao",
+        "Haoran Chen",
+        "Luyun Fan",
+        "Danilo P. Mandic",
+        "Liyuan Wang"
+      ],
+      "summary": "Cardiovascular diseases account for nearly one in three deaths worldwide. Continuous monitoring of cardiac electrical activity and haemodynamics supports early detection and diagnosis. However, artefacts, interruptions, reliance on invasive sensors and limited observation windows complicate simultaneous signal acquisition. Here we introduce OmniCardio, the first autoregressive foundation model for versatile cardiovascular signal generation. By performing next-token prediction over compressed wav",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24164v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24164v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24101",
+      "title": "Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation",
+      "authors": [
+        "Tathagata Raha",
+        "Clement Christophe",
+        "Praveenkumar Kanithi",
+        "Ronnie Rajan"
+      ],
+      "summary": "Training a small language model for incremental clinical note generation requires intermediate document states: partial notes reflecting what should be documented after each segment of a conversation. These do not exist in any standard dataset. We treat their generation as a pipeline engineering problem. Using five frontier language models as both generators and evaluators, we work through each design decision: which model writes the best initial notes, whether intermediates should be built forw",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24101v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24101v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.24091",
+      "title": "From mentoring to co-creation: research visions for trustworthy data \\&amp;amp; AI pipelines from the ADBIS 2025 doctoral consortium school",
+      "authors": [
+        "Luis Filipe Campos Cardoso",
+        "Bingxiang Chen",
+        "Pedro Natanael da Silva",
+        "Enrico Gallinucci",
+        "Paolo Giordano",
+        "Achraf Hmimou",
+        "Lena John",
+        "Tommaso Ruga",
+        "Maja Schneider",
+        "Guillaume Dominguez",
+        "Genoveva Vargas-Solar"
+      ],
+      "summary": "This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology supports the agile identification of timely research challenges and the co-construction of research proposals around a common topic defined by the participants. Structured group work enabled participants to align vocabularies, ",
+      "published": "2026-12-15",
+      "publishedDate": {
+        "iso": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.24091v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.24091v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.17326",
       "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
@@ -444,434 +902,6 @@
         "cs.AI"
       ],
       "comments": "Accepted at AAAI AISI 2027",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11687",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "authors": [
-        "Amir Aghdam",
-        "Shawn Bonk",
-        "Mahdi Alizadeh"
-      ],
-      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11687v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11687v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "comments": "10 pages, 4 figures, 3 tables. Code and demo: https://amir-aghdam.github.io/MedNav/",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11664",
-      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
-      "authors": [
-        "Jayanth Shreekumar",
-        "Sabine Brunswicker"
-      ],
-      "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly dete",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11664v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11664v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11648",
-      "title": "BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI",
-      "authors": [
-        "Amir Aghdam",
-        "Nikolaos Mouchtouris",
-        "Kevin Hines",
-        "Mahdi Alizadeh"
-      ],
-      "summary": "The structural connectome (SC) is a graph of white-matter connections between atlas-defined brain regions. It is altered across neurological and psychiatric disorders, making it a promising biomarker. Diffusion MRI (dMRI) with tractography is the only non-invasive way to estimate the SC in vivo, yet dMRI is prone to motion and acquisition artifacts and often omitted from routine clinical protocols. T1-weighted (T1w) MRI is acquired almost universally. Connectome analysis therefore remains inacce",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11648v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11648v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "10 pages, 5 figures, 7 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11642",
-      "title": "Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
-      "authors": [
-        "Alexander Möllers",
-        "Marvin Sextro",
-        "Cornelius Böhm",
-        "Ari Angelo",
-        "Christina Embacher",
-        "Marija Pezer",
-        "Recepcan Adigüzel",
-        "Suhas Pandhe",
-        "Sophie Laturnus",
-        "Rosemarie Krupar",
-        "Kai Standvoss",
-        "Timo Milbich",
-        "Gerrit Erdmann",
-        "Roman Schulte-Sasse",
-        "Klaus-Robert Müller",
-        "Verena Aumiller",
-        "Maximilian Alber",
-        "Frederick Klauschen",
-        "Simon Schallenberg",
-        "Lukas Ruff"
-      ],
-      "summary": "H&amp;E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11642v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11642v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG",
-        "q-bio.QM"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11625",
-      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
-      "authors": [
-        "Amir Asiaee",
-        "Siyuan Ma",
-        "Hirak Sarkar"
-      ],
-      "summary": "Spatial omics links neighboring cells to molecular responses, but prevailing analyses conflate neighborhood composition with cellular activity. We introduce SpatialCausal, an open-source framework for spatial transcriptomics, protein imaging, and RNA-protein co-assays that distinguishes changes in neighboring-cell state at fixed composition from replacement of one cell type by another. It combines spatially buffered cross-fitting, block-aware uncertainty, overlap diagnostics, contamination contr",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11625v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11625v1",
-      "categories": [
-        "cs.LG",
-        "q-bio.QM",
-        "stat.ME"
-      ],
-      "comments": "25 pages, 6 main figures, 3 Extended Data figures. Code and reproducible walkthroughs at https://github.com/AsiaeeLab/spatialcausal",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11592",
-      "title": "LLM agents refine a single-site water model",
-      "authors": [
-        "Alexander Zhao",
-        "Achuth Chandrasekhar",
-        "Dariush M. Heiranian",
-        "Amir Barati Farimani"
-      ],
-      "summary": "Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial te",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11592v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11592v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11579",
-      "title": "Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points",
-      "authors": [
-        "Behrooz Mamandipoor",
-        "Martin Krause",
-        "Brian H. Park",
-        "Isabella Shen",
-        "Rodney A. Gabriel"
-      ],
-      "summary": "Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient record. We investigated whether self-supervised representations of patient history could provide reusable predictive information at three inpatient decision points: hospital admission, intensive care unit (ICU) admission, and hospital discharge. In this retrospective study, we analyzed 546,028 hospital admissions from 223,452 patients using MIMIC-IV and MIMIC-CXR. We pre",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11579v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11579v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11466",
-      "title": "Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search",
-      "authors": [
-        "Anamika Lochab",
-        "Sheshera Mysore",
-        "Maks Cegielski-Johnson",
-        "Sydney Graham",
-        "Ruqi Zhang",
-        "Zinan Lin",
-        "Sihao Chen",
-        "Longqi Yang"
-      ],
-      "summary": "Differentially private (DP) synthetic text enables data sharing and LLM development on private data while providing a formal privacy guarantee to data owners. A rich line of work has developed algorithms for DP computations and data synthesis, and practitioners carefully construct data synthesis pipelines to maximize the utility of synthesized data while satisfying a \"privacy budget\". Expectedly, no single synthesis method results in the best data for the diverse applications and domains practit",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11466v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11466v1",
-      "categories": [
-        "cs.CR",
-        "cs.CL",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11450",
-      "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
-      "authors": [
-        "Joongyeub Yeo",
-        "Christopher T. Symons"
-      ],
-      "summary": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operat",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11450v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11450v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "comments": "To appear in the 40th Conference on Neural Information Processing Systems (NeurIPS 2026) Workshop: PTA: From Pretrained Representations to Acting Agents",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11437",
-      "title": "Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions",
-      "authors": [
-        "Youssef Mohamed",
-        "Imran Razzak",
-        "Xiuying Chen"
-      ],
-      "summary": "Misread handwritten prescriptions harm patients, yet no one has measured against an expert standard whether vision-language models (VLMs) can read them, meaning recover a complete, structured medication order rather than a transcript of the ink. We present Rosheta: 2,000 real handwritten Egyptian prescriptions (6,651 medication items, 89% Arabic-English code-switched) with pharmacist-verified gold annotations and validated field-specific scoring. We evaluate 20 open and closed VLMs against three",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11437v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11437v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11421",
-      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-      "authors": [
-        "Yulong Ao",
-        "Qingliang Zhang",
-        "Weitao Li",
-        "Ke Yang",
-        "Yufeng Yang",
-        "Shaopu Song",
-        "Da Chen",
-        "Xingyi Han",
-        "Shun Yao",
-        "Xingchuan Gu",
-        "Yuze Wenren",
-        "Zhenhua Fan",
-        "Xiangjun Song",
-        "Zihang Ma",
-        "Gengxin Li",
-        "Songlin Li",
-        "Mingliang Tao",
-        "Huiyang Li",
-        "Lai Yuan",
-        "Xunhao Lai",
-        "Haohai Sun",
-        "Pengyu Zhao"
-      ],
-      "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to shorten step time. Disconnected workload, framework, and hardware measurements further hide whether slowdowns stem from load skew, execution stalls, or hardware faults. Existing tools sit at two extremes: kernel tracers are too heavy for continuous production use and lack end-to-end dependency context",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11421v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11421v1",
-      "categories": [
-        "cs.AI",
-        "cs.DC",
-        "cs.PF"
-      ],
-      "comments": "38 pages, 13 figures, 6 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11417",
-      "title": "PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians",
-      "authors": [
-        "Zhifeng Wang",
-        "Long Peng",
-        "Xingyue Zhao",
-        "Chenyang Zhu",
-        "Kai Xu",
-        "Renjiao Yi"
-      ],
-      "summary": "Magnetic resonance imaging (MRI) is crucial for clinical diagnosis. However, scan time and hardware constraints often result in low-resolution or anisotropic acquisitions, limiting the detection of fine anatomical structures and subtle lesions. Existing super-resolution methods are designed for fixed magnification factors, thereby limiting their ability to support arbitrary-scale image reconstruction. Implicit neural representations partially relax this constraint but often require high inferenc",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11417v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11417v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11371",
-      "title": "TRACE-Mel: a training-free multi-evidence AI framework for explainable and auditable melanoma assessment",
-      "authors": [
-        "Ping-Cheng Ku",
-        "Wei-Lun Huang",
-        "Giuseppe Argenziano",
-        "Davood Tashayyod",
-        "Mehran Armand"
-      ],
-      "summary": "Existing melanoma classification systems often output a malignancy score without transparent supporting evidence for clinical review. In this work, we propose TRACE-Mel (Training-free Reconciliation Across Complementary Evidence for Melanoma), a framework combining dermoscopic descriptions, quantitative lesion measurements, retrieved similar cases, and pretrained classifier predictions. A local language model combines these sources into a diagnostic assessment and grounded explanation. We retros",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11371v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11371v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "27 pages, 6 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11284",
-      "title": "What Remains After Retraction? Evidence Withdrawal in Medical VLMs",
-      "authors": [
-        "Avinash Goutham Aluguvelly"
-      ],
-      "summary": "Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a vision-language model to the behaviour it shows without that evidence. Using chest radiography as the test bed, we evaluate four models (Qwen2.5-VL-7B, MedGemma-4B, GPT-4.1, GPT-5.5) on 388 VinDr-CXR images under seven conversation conditions. Each model first reads an image with a refer",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11284v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11284v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "9 pages, 2 figures, 4 tables. Accepted for oral presentation at the NeurIPS 2026 Med-Reasoner Workshop",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.11233",
-      "title": "Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation",
-      "authors": [
-        "Alankar Agarwal",
-        "Yann Favennec",
-        "Christophe Josset",
-        "Nicolas Baudin",
-        "Debarghya Banerjee",
-        "Anass Nouri",
-        "Nesrin Mansouri",
-        "Romain Bourcier",
-        "Laurence Rouet",
-        "Florent Autrusseau"
-      ],
-      "summary": "Although AI-based tools are already available -and quite effective- to assist neuroradiologists in aneurysm detection, predicting aneurysm formation, growth, and potential rupture remains a major challenge. Computational fluid dynamics (CFD) provides valuable insights into the hemodynamic conditions within aneurysms, particularly the stresses exerted on the arterial wall, which may help clinicians assess the risk of aneurysm progression. However, CFD simulations are computationally expensive and",
-      "published": "2026-12-07",
-      "publishedDate": {
-        "iso": "2026-12-07",
-        "year": 2026,
-        "month": 12,
-        "day": 7
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.11233v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.11233v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "",
       "arxivVersion": "v1"
     }
   ]

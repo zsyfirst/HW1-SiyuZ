@@ -14,11 +14,420 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-22T05:17:47.915Z",
-  "fetchedAt": "2026-12-22T05:17:47.915Z",
+  "lastUpdated": "2026-12-23T04:33:02.818Z",
+  "fetchedAt": "2026-12-23T04:33:02.818Z",
   "totalPapers": 30,
   "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.37076",
+      "title": "Same Budget, Different Learner: Schedule Gap in Active Learning",
+      "authors": [
+        "Julia Machnio",
+        "Dustin Carrión-Ojeda",
+        "Simone Schaub-Meyer",
+        "Mads Nielsen",
+        "Mostafa Mehdipour Ghazi"
+      ],
+      "summary": "Active learning (AL) aims to reduce labeling effort by selecting examples for annotation. AL methods are commonly compared by accuracy at the same annotation budget. However, many small acquisition batches or a few large ones can reach the same budget with different model updates and potentially different accuracies. We study this schedule dependence in Deep AL by defining the schedule gap, which measures the average accuracy difference between acquisition schedules at shared cumulative budgets.",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.37076v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.37076v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "comments": "29pages, 5 figures, 18 tables, including supplementary material. Julia Machnio and Dustin Carrión-Ojeda contributed equally. Submitted to ICLR",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36975",
+      "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+      "authors": [
+        "Jihun Kim",
+        "Dong Hyun Kim",
+        "Youngmin Kim",
+        "Geonhee Lee",
+        "Chungmu Jun",
+        "Chang Won Park",
+        "Youmin Shin",
+        "Jiho Song",
+        "Soomin Kim",
+        "Seowoo Lee",
+        "Hong-In Kim",
+        "Du Hyun Ro",
+        "Young-Gon Kim"
+      ],
+      "summary": "Most artificial intelligence systems for musculoskeletal radiographs address one region and one finding, and the field lacks the large image-report and question-answer collections that underpin chest radiograph vision-language models (VLMs). Here we show that a compact VLM fine-tuned on curated multisource data can interpret musculoskeletal radiographs across body regions and tasks. We converted hospital reports, public labels, literature figures and CT projections into 2.36 million question-ans",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36975v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36975v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comments": "61 pages, 10 main figures, 5 main tables; supplementary appendix with 6 figures and 8 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36864",
+      "title": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "authors": [
+        "Chunyan Mu"
+      ],
+      "summary": "As AI and multiagent systems (MASs) increasingly influence consequential decisions such as lending, hiring, and healthcare, it is important to understand not only whether bias exists, but how much bias arises and which agents can cause or prevent it. We propose a quantitative framework for reasoning about bias in MASs under strategic and probabilistic behaviour. Building on concurrent stochastic games, we introduce bias-aware stochastic MASs and define a family of degree-of-bias measures: the di",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36864v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36864v1",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36429",
+      "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+      "authors": [
+        "Zenan Huang",
+        "Chao Li",
+        "Zhihao Tang",
+        "Jiaqi Wu",
+        "Jun Zhao"
+      ],
+      "summary": "Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that checks both individual evidence states and how decisions respond to specified changes in evidence. ",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36429v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36429v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "23 pages, 5 figures, 14 tables, including appendices",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36356",
+      "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "authors": [
+        "Bangwei Guo",
+        "Guoning Zhang",
+        "Yang Zhou",
+        "Difei Gu",
+        "Jiaojiao Han",
+        "Wujiang Xu",
+        "Leon Axel",
+        "Dimitris Metaxas"
+      ],
+      "summary": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across ",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36356v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36356v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36294",
+      "title": "Aligning Rule-Governed Agents and Their Evaluation",
+      "authors": [
+        "Pankaj Malhotra",
+        "Sankalp Arora",
+        "Abhijeet Anand",
+        "Karan Yadav"
+      ],
+      "summary": "We study rule-governed agents, whose valid behavior depends on domain rules but whose responses may be judged against the wrong standard. An agent may follow the current rule yet fail because its evaluation case, automated evaluator, or human reviewer uses a different version; conversely, an evaluator may accept an invalid response because its criterion omits a required condition. We propose a verification framework that links shared, versioned governing rules to the guidance used across four ro",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36294v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36294v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "23 pages, 8 figures, 3 tables. Accepted at the NeurIPS 2026 Workshop \"Who Verifies the Agents? Toward Reliable Agent Development\" (non-archival)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36086",
+      "title": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
+      "authors": [
+        "Jialan Zheng",
+        "Zihan Li",
+        "Xun Yuan",
+        "Mingxuan Liu",
+        "Ziang Wang",
+        "Kasidit Annmahapong",
+        "Hongjia Yang",
+        "Yifei Chen",
+        "Rui Li",
+        "Yi Liao",
+        "Haibo Qu",
+        "Ziyu Li",
+        "Qiyuan Tian"
+      ],
+      "summary": "Self-supervised learning can improve microstructure quantification from sparsely sampled diffusion MRI (dMRI), but its performance depends on data-specific choices of input representation, network architecture, and training strategy. We present MicroAgent, a physics-informed agentic framework that learns to design self-supervised quantification algorithms conditioned on data characteristics and the target diffusion model. Using in-context reinforcement learning (ICRL), MicroAgent iteratively ref",
+      "published": "2026-12-22",
+      "publishedDate": {
+        "iso": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36086v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36086v1",
+      "categories": [
+        "physics.med-ph",
+        "cs.LG"
+      ],
+      "comments": "Code: https://github.com/zjl21/MicroAgent",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.36031",
+      "title": "GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes",
+      "authors": [
+        "Iain Rice",
+        "Finn Dudley"
+      ],
+      "summary": "Partial observability creates two distinct challenges for a world model: preserving information about the system and predicting a distribution over its future given uncertain measurements. We introduce GP-JEPA, an action-free joint-embedding predictive architecture that propagates uncertainty from causal Gaussian process (GP) observation filtering through a shared deep GP encoder to probabilistic latent dynamics. The predictive objective matches the encoded future distribution by Kullback-Leible",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.36031v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36031v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35868",
+      "title": "Exploring multicellular regulatory networks with a multi-agent AI system",
+      "authors": [
+        "Xiao Xiao",
+        "Jiashu He",
+        "Sizhuang He",
+        "Shiyang Zhang"
+      ],
+      "summary": "Identifying ligand--receptor interactions that drive pathogenic cell states can reveal targets for therapeutic intervention. Yet linking intercellular signals to downstream transcriptional programs remains challenging: it requires both single-cell spatial resolution and transcriptome-wide coverage from scRNA-seq and imaging-based spatial transcriptomics but imputation results varies across methods, statistical models with different inductive bias and assumpations often disagree, and running mult",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35868v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35868v1",
+      "categories": [
+        "q-bio.QM"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35713",
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "authors": [
+        "Josip Vrdoljak",
+        "Ivan Luksic",
+        "Domjan Baric"
+      ],
+      "summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), ",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35713v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35713v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "17 pages, 5 figures, 8 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35396",
+      "title": "AI readers of medical images share more misses with each other than with human readers",
+      "authors": [
+        "Soroosh Tayebi Arasteh",
+        "Sven Nebelung",
+        "Daniel Truhn"
+      ],
+      "summary": "Two clinicians can independently interpret the same medical image to reduce the risk of missing an abnormality. Screening trials now test artificial intelligence (AI) as one reader. Replacing both clinicians requires knowing whether two AI systems miss the same abnormalities. However, to our knowledge, no medical imaging study has compared shared misses between AI pairs and human-AI pairs. In this study, we used more than 280,000 images from 8 modalities and 34 datasets. We compared 45 AI reader",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35396v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35396v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35349",
+      "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+      "authors": [
+        "Angana Borah",
+        "Zara Burzo",
+        "Ron Eglash",
+        "Mahzad Khoshlessan",
+        "Zhijing Jin",
+        "Ramaswami Mahalingam",
+        "Joan Nwatu",
+        "Minal R. Patel",
+        "Álvaro Vega-Hidalgo",
+        "Tiffany Wu",
+        "Laura Lein",
+        "Rada Mihalcea"
+      ],
+      "summary": "Poverty is consistently identified as one of the world's most pressing challenges. Although recent years have brought significant advances in AI with impact across many disciplines, we still have limited understanding of how AI can help address poverty and conversely, how it may amplify existing or create new inequalities. In this paper, we examine where AI may complement and contribute to addressing core barriers faced by individuals and communities living in poverty, including limited basic re",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35349v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35349v1",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "comments": "Paper accepted at the International Association for Safe and Ethical AI Conference (IASEAI 2027)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35302",
+      "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
+      "authors": [
+        "Yenho Chen",
+        "Maxwell A. Xu",
+        "Christopher Rozell"
+      ],
+      "summary": "Multimodal time-series contrastive learning is a promising approach for learning features that track health states across subjects from unlabeled continuous wearable recordings. Many clinical states of interest are defined by their temporal patterns that recur across subjects, or \\emph{shared dynamics}. However, existing methods are trained with an unstructured view-matching task that can be solved without modeling these dynamics. As a result, these methods may fail to distinguish closely relate",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35302v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35302v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "Preprint",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35269",
+      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+      "authors": [
+        "Shengxi Zhang",
+        "Yanpeng Hu"
+      ],
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed me",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35269v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35269v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "32 pages (9 pages main text, 18 pages appendix), 8 figures. Preprint",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.35202",
+      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
+      "authors": [
+        "Fiza Pathan",
+        "Sudhanshu Kakkar",
+        "Azizul Haque",
+        "Prajakta Belsare",
+        "Moh Khalid Hasan"
+      ],
+      "summary": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These days I'm doing much better.\" Despite several signs of distress, the writer describes improvement. A model relying on such signs may flag this person while missing others still struggling. To our knowledge, there is hardly any dataset in the literature that records whether a narr",
+      "published": "2026-12-21",
+      "publishedDate": {
+        "iso": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.35202v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35202v1",
+      "categories": [
+        "cs.LG",
+        "cs.HC"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.33526",
       "title": "Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains",
@@ -416,443 +825,6 @@
         "cs.AI"
       ],
       "comments": "40 pages, 5 figures, 8 extended data figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29399",
-      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-      "authors": [
-        "Soroosh Tayebi Arasteh",
-        "Andreas Maier",
-        "Daniel Truhn"
-      ],
-      "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a ",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29399v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29399v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "comments": "Accepted at ICLR 2027",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29373",
-      "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
-      "authors": [
-        "Xiyuan Wei",
-        "Siqi Guo",
-        "Fahim Ahmed Zaman",
-        "Yuyi Chen",
-        "Xiaodong Wu",
-        "Kan Liu",
-        "Tianbao Yang"
-      ],
-      "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a ",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29373v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29373v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "26 pages, 6 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29308",
-      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "authors": [
-        "Xavier A Velez",
-        "Audrey Weigle",
-        "Qichen Li",
-        "Zuzana Koscova",
-        "Haoqi Sun",
-        "Shenghan Wen",
-        "Umakanth Katwa",
-        "Robert Thomas",
-        "Dennis Hwang",
-        "Lynn M Trotti",
-        "Emmanuel Mignot",
-        "Reza Sameni",
-        "Samaneh Nasiri",
-        "M Brandon Westover",
-        "Yashar Kiarashi",
-        "Matthew A Reyna",
-        "Gari D Clifford"
-      ],
-      "summary": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and ",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29308v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29308v1",
-      "categories": [
-        "q-bio.QM",
-        "cs.LG",
-        "eess.SP"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29218",
-      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-      "authors": [
-        "Johan Fredin Haslum",
-        "Alán F. Muñoz",
-        "Cihan Ruan",
-        "Anne E. Carpenter",
-        "Shantanu Singh",
-        "Runxi Shen"
-      ],
-      "summary": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. It contains approximately 3",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29218v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29218v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG",
-        "q-bio.QM",
-        "q-bio.SC"
-      ],
-      "comments": "42 pages, 10 figures, 15 tables. See https://github.com/carpenter-shen-lab/mislocus for the benchmark, https://github.com/carpenter-shen-lab/mislocus-paper for reproduction code, and https://huggingface.co/datasets/carpenter-shen-lab/MisLocus (https://doi.org/10.57967/hf/12509) for the dataset",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29196",
-      "title": "EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting",
-      "authors": [
-        "Samra Sana"
-      ],
-      "summary": "Reliable short-term epidemic forecasting requires models that capture temporal disease dynamics while accounting for heterogeneity across population groups and geographical settings. We propose EpiSTAGE-Net, an Epidemic Spatial-Temporal Age-aware Graph Network for direct multi-horizon forecasting of age-specific COVID-19 notification rates across European countries. EpiSTAGE-Net represents six epidemiological age groups as graph nodes and employs graph-based message passing to learn dependencies",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29196v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29196v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29131",
-      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
-      "authors": [
-        "Yifan Zhou",
-        "Wenhao Wang",
-        "Ruiwen Hu",
-        "Yaxin Du",
-        "Yijun Lu",
-        "Lifeng Fan",
-        "Siheng Chen"
-      ],
-      "summary": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current capabilities and weaknesses of the model. \\textsc{EvoSynth} maintains a hierarchical capability evoluti",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29131v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29131v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29127",
-      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-      "authors": [
-        "Samuel Thio",
-        "David Tang",
-        "Gordon Forbes",
-        "James Roberts",
-        "Joseph Mayhew",
-        "Armaan Wallia",
-        "Titus Murphy",
-        "Justin Healy",
-        "Saif Latifi",
-        "Daniel Stahl",
-        "Thomas Searle",
-        "James T H Teo",
-        "Yali Du",
-        "Richard Dobson"
-      ],
-      "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in ot",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29127v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29127v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.HC"
-      ],
-      "comments": "33 pages, 3 figures, 3 tables; supplementary material included (7 tables, 1 figure, and an appendix with the 14 vignettes and marking rubrics). Protocol and analysis plan: https://github.com/sthio90/clinical-arena-protocol",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29120",
-      "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
-      "authors": [
-        "Tirthajit Baruah",
-        "Punit Rathore"
-      ],
-      "summary": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions are combined, and auxiliary objectives, no combination reliably improved on its best component. To understand why, we study the simplest composite case in a controlled setup rather than propose a meth",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29120v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29120v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.29117",
-      "title": "Juno: a Volumetric Foundation Model for Breast MRI",
-      "authors": [
-        "Vivien van Veldhuizen",
-        "Tim Veenboer",
-        "Eric Marcus",
-        "George Yiasemis",
-        "Luuk Balkenende",
-        "Ritse M. Mann",
-        "Jonas Teuwen",
-        "Kevin B. W. Groot Lipman"
-      ],
-      "summary": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-s",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.29117v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29117v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28948",
-      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-      "authors": [
-        "Shihao Xu",
-        "Mingcong Zuo",
-        "Xinying Zhang",
-        "Zhenlin Zhang",
-        "Jiani Cheng",
-        "Wenbo Wang",
-        "Weiling Chen",
-        "Yuqi Zhang",
-        "Yuting Yan",
-        "Jingwen Jin",
-        "Haiyang Geng",
-        "Dongjie Tao",
-        "Minghao Wang"
-      ],
-      "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse pr",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28948v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28948v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28936",
-      "title": "Hierarchical Structural Uncertainty: A General Framework for Representing Uncertainty in Predictive Models",
-      "authors": [
-        "Gabriela Czanner",
-        "Martina Billichova",
-        "Dmytro Furman",
-        "Michal Luley",
-        "Sirma Orguc",
-        "Nery A. Riquelme Granada",
-        "Silvester Czanner",
-        "Emery N. Brown"
-      ],
-      "summary": "Predictive models increasingly support decision-making across artificial intelligence, machine learning, statistics, and the sciences. Although substantial progress has been made in estimating, calibrating, and decomposing predictive uncertainty, existing approaches typically represent uncertainty only after marginalisation into a predictive distribution. This aggregation collapses structurally distinct sources of uncertainty into a single predictive summary, limiting the interpretability of pre",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28936v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28936v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28867",
-      "title": "Aligning and Folding: What Networks Do Before They Learn",
-      "authors": [
-        "Jingchuan Xiao",
-        "Xinyi Sui",
-        "Cihan Ruan"
-      ],
-      "summary": "Architectures are usually organized by name, which hides an elementary question: what are the reusable pieces from which they are assembled? We answer that a network is an alternation of two processes. An align exposes patterns on arbitrary supports in comparable coordinates; a fold combines responses and may identify distinctions. Convolutional networks, transformers, and state-space mixers are sub-families of this single class: residual blocks, a pre-norm transformer block, and the mixer of Ma",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28867v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28867v1",
-      "categories": [
-        "cs.LG",
-        "cs.NE"
-      ],
-      "comments": "33 pages, 2 figures, 15 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28730",
-      "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-      "authors": [
-        "Hao Wu",
-        "Zhenhong Zhou",
-        "Zherui Li",
-        "Tianlong Xu",
-        "Haoyang Li",
-        "Xing Fan",
-        "Qingsong Wen"
-      ],
-      "summary": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 rea",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28730v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28730v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "comments": "31 pages, 10 figures, 2 tables. Project page: https://ai-for-edu.github.io/LAM-MathDiag/ ; Code: https://github.com/ai-for-edu/LAM-MathDiag ; Model: https://huggingface.co/easylearning/LAM-MathDiag ; Demo: https://huggingface.co/spaces/easylearning/LAM-MathDiag-Demo",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28670",
-      "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
-      "authors": [
-        "Yuezhe Yang",
-        "Xingbo Dong",
-        "Hao Wang",
-        "Zhe Jin",
-        "Jinman Kim",
-        "Lei Bi"
-      ],
-      "summary": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora. Generated reports alone are difficult to interpret because radiology templates, prompt sensitivity, and language familiarity can all resemble training-data reuse. We present $M^3$-DETECT, a black-box audit that uses only generated responses and organizes the analysis into three layers. Layer 1 measures rec",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28670v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28670v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "Accepted at AAAI 2027 AISI. 11 pages, 2 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.28628",
-      "title": "TRACE: Temporal Relevance Attribution for Clinical Explanations",
-      "authors": [
-        "He-Kai Cheng",
-        "Joyce Tzu-Yu Liu"
-      ],
-      "summary": "Irregularly sampled multivariate clinical time series are central to intensive care unit (ICU) risk prediction, yet deployable models must be both highly accurate and faithfully interpretable. Practitioners currently face a sharp trade-off: inherently interpretable architectures often rely on heuristic attention mechanisms without strict faithfulness guarantees, while rigorous post-hoc methods such as Integrated Gradients incur prohibitive computational costs. We introduce Temporal Relevance Att",
-      "published": "2026-12-17",
-      "publishedDate": {
-        "iso": "2026-12-17",
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.28628v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28628v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "comments": "",
       "arxivVersion": "v1"
     }
   ]

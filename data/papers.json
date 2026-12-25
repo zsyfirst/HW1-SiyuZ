@@ -14,11 +14,418 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-24T04:41:37.766Z",
-  "fetchedAt": "2026-12-24T04:41:37.766Z",
+  "lastUpdated": "2026-12-25T04:20:23.919Z",
+  "fetchedAt": "2026-12-25T04:20:23.919Z",
   "totalPapers": 30,
-  "newPapers": 0,
+  "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.41344",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to unders",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41344v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41344v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41316",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "authors": [
+        "Hossein Sholehrasa",
+        "Xuan Xu",
+        "Shahzad Raza",
+        "Doina Caragea",
+        "Muhammad Talha Shaukat",
+        "Faiz Anwer",
+        "Majid Jaberi-Douraki"
+      ],
+      "summary": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41316v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41316v1",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "comments": "Accepted at the 2026 IEEE International Conference on Big Data (IEEE BigData 2026)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41292",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu",
+        "Qiyi Xie",
+        "Chenxi Yang",
+        "Luke del Balzo",
+        "Zhaolin Chen",
+        "Xiaofeng Yang"
+      ],
+      "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own r",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41292v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41292v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41253",
+      "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+      "authors": [
+        "Akshay Bhagwan Sonawane",
+        "Sophie Choe",
+        "Lakshman Tamil"
+      ],
+      "summary": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging distribution shifts and four same-source controls. All experiments used noiseless simulations, with",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41253v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41253v1",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41219",
+      "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+      "authors": [
+        "Xuewei Chen",
+        "Gou Tan",
+        "Pengfei Chen"
+      ],
+      "summary": "Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited evidence about fault diagnosis under this condition. We define such cases as metrics-insufficient faults (MIFs) and construct HadoopMIF to evaluate fault",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41219v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41219v1",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41198",
+      "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+      "authors": [
+        "Udvas Das",
+        "Achraf Azize",
+        "Debabrota Basu"
+      ],
+      "summary": "In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori. We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and cost signals. First, we characterise the statistical instability of exactly ",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41198v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41198v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.41059",
+      "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+      "authors": [
+        "Ritvij Sharma"
+      ],
+      "summary": "Removing age and sex from a medical foundation model's features is a standard fairness intervention, and the accuracy it costs is usually read as a fairness-accuracy trade-off. The cost has two explanations. The model may use age or sex as a shortcut, or the disease may change the image along the same directions as aging, as glaucoma and aging both change the optic disc. Only the second is a trade-off against biology. We give a test that separates them: it pairs diseased and healthy patients of ",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41059v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41059v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40970",
+      "title": "ReTBiLa: A Novel Resting-to-Task EEG Signals Prediction Framework with Bidirectional Decoupling and Latent Guiding for Early Detection of Subclinical Depression",
+      "authors": [
+        "Shangen Han",
+        "Wanying Yang",
+        "Jinhong Ding",
+        "Cheng He",
+        "Jing Ju",
+        "Zeyu Du",
+        "Likun Xia"
+      ],
+      "summary": "Depression is a persistent, difficult-to-treat public health threat. Early detection of subclinical or subthreshold depression (SD) is critical to prevent progression to major depressive disorder. Compared with wrist-worn wearables, EEG has greater clinical value as it directly reflects brain function. Task-state EEG reveals task-related brain regions but requires time-consuming tasks, making it impractical for rapid, large-scale screening. Resting-state EEG (rs-EEG) is easier and faster to acqu",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40970v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40970v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40861",
+      "title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",
+      "authors": [
+        "Zhuo Deng",
+        "Zhicheng Du",
+        "Menghui Zhang",
+        "Lan Ma"
+      ],
+      "summary": "Vision-language model (VLM) agents increasingly call specialist tools for clinical diagnosis, and their evaluation implicitly assumes that a successful call provides reliable evidence. Real clinical tools break this assumption: they can return plausible, well-formed results that are wrong, without reporting an error. We call these silent tool failures and ask whether agents reject them or follow them. We introduce OphENV, an ophthalmic agent environment that connects 258 expert-reviewed hospital",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40861v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40861v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "6 pages, 3 figures, 3 tables. First version completed in July 2026",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40846",
+      "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+      "authors": [
+        "Nick Lechtenboerger",
+        "Peter Hirsch",
+        "Lisa Mais",
+        "Dagmar Kainmueller"
+      ],
+      "summary": "Self-supervised learning (SSL) models have demonstrated strong generalization capabilities, yet pre-training in specific target domains still yields considerable in-domain gains. To this end, current data curation practices often aim to cover as many concepts as possible and to balance them. In this work, we show that, once the coarse regions of a domain are covered, training on fewer concepts with more distinct samples per concept improves both downstream performance and generalization. We cond",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40846v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40846v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40841",
+      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+      "authors": [
+        "Elodie Germani",
+        "Fatima Zeineddine",
+        "Charbel Mourad",
+        "Shadi Albarqounia"
+      ],
+      "summary": "Foundation Models are increasingly used in medical imaging, yet their behavior under severe domain heterogeneity remains poorly understood. We study pretrained image encoders as feature extractors for mammography classification across ten datasets spanning diverse acquisition pipelines, populations, and geographic regions. Classifiers trained on aggregated heterogeneous data exhibit dataset-dependent failure modes, with substantial disparities in error rates, confidence, and calibration across d",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40841v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40841v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40773",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "authors": [
+        "Meh Jabeen",
+        "Kinza Sardar",
+        "Daniyal Sabir",
+        "Usama Bin Khalid",
+        "Ali Umair",
+        "Ahmad Din",
+        "Tianjun Ma"
+      ],
+      "summary": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learning components: ResNet50 for visual feature extraction, persistent homology (PH) for topological repr",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40773v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40773v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comments": "41 pages, 9 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40628",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "authors": [
+        "Scott Fleming",
+        "Arjun Beniwal",
+        "Shreyas Bhave",
+        "Minh Phan",
+        "Nam Le",
+        "Carson Lam",
+        "Jason Alan Fries"
+      ],
+      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused ",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40628v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40628v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comments": "75 pages (14-page main text, 61-page supplement), 17 figures (5 main, 12 supplementary), 15 supplementary tables. Scott Fleming, Arjun Beniwal, and Shreyas Bhave contributed equally. Code available at https://github.com/frieslab-stanford/blindspot (BlindSpot) and https://github.com/smarterdx/artis (ARTIS)",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40579",
+      "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
+      "authors": [
+        "Haichao Du",
+        "Jie Zhao",
+        "FangFang Cui",
+        "Yaliang Zhao",
+        "An Guo",
+        "Jia Li"
+      ],
+      "summary": "Ranking responses to a single medical image does not directly teach a model how the likelihood of a finding should change across examinations. We propose MMedVLM-GR, which uses group relative policy optimization to train separate models for medical visual question answering and radiology report generation. For question answering, we reward normalized matches for closed answers and use token F1 to give partial credit for open answers. For report generation, a frozen GREEN evaluator scores candida",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40579v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40579v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.40407",
+      "title": "WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation",
+      "authors": [
+        "Kyungkeon Chung",
+        "Hyejin Lee",
+        "Junyoung Park"
+      ],
+      "summary": "Group Relative Policy Optimization (GRPO) learns from differences in the quality of multiple outputs sampled from the same input. In medical image segmentation, however, masks sampled from a single probability map can differ at the pixel level yet receive nearly identical rewards, limiting the relative learning signal. We propose WithinGRPO, a policy optimization framework that operates on a single segmentation head without modifying the model architecture or increasing inference cost. We sample",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.40407v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40407v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "9 pages, 3 figures, 3 tables",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.37076",
       "title": "Same Budget, Different Learner: Schedule Gap in Active Learning",
@@ -426,405 +833,6 @@
         "cs.HC"
       ],
       "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33526",
-      "title": "Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains",
-      "authors": [
-        "Dmitry Ryabtsev",
-        "Boris Vasilyev",
-        "Sergey Shershakov"
-      ],
-      "summary": "Machine-learning (ML) components are increasingly embedded in software systems whose outputs are reviewed by an accountable human expert before any action is taken. An end-to-end model that maps raw input to a single conclusion gives that expert nothing to check except the conclusion itself, so the correctness of the system cannot be argued or verified at any finer grain than \"the model is usually right.\" This paper proposes an assurance-driven framework in which domain experts and software engi",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33526v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33526v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "14 pages, 2 figures, 4 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33522",
-      "title": "FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models",
-      "authors": [
-        "Wahid Faisal",
-        "Azmine Toushik Wasi",
-        "Mohammed Eunus Ali",
-        "Md Rizwan Parvez"
-      ],
-      "summary": "Spatial reasoning is foundational to intelligent systems, yet its evaluation in multi-modal large language models (MLLMs) remains fragmented across narrow benchmarks that test isolated skills. We introduce FrontierSpatial, a unified bench- mark and evaluation framework for large-scale spatial reasoning. We consolidate 22 existing datasets into 7,838 questions paired with 11,825 images, organizedinto 7 categories, 19 sub-categories, and 65 fine-grained tasks spanning physical,geometric, knowledge",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33522v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33522v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33417",
-      "title": "DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models",
-      "authors": [
-        "Azmine Toushik Wasi",
-        "Wahid Faisal",
-        "Mohammed Eunus Ali",
-        "Md Rizwan Parvez"
-      ],
-      "summary": "Visual mathematical reasoning requires integrating visual evidence with mathematical concepts, yet its evaluation in multimodal large language models (MLLMs) remains fragmented across benchmarks targeting limited domains and skills. We introduce DeepVisualMath, a unified benchmark and evaluation framework for holistic assessment of visual mathematical reasoning. The benchmark comprises 10,298 questions, organized into 7 categories, 18 subcategories, and 80 tasks, spanning applied sciences, conti",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33417v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33417v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33416",
-      "title": "Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention",
-      "authors": [
-        "Jiaxu Li",
-        "Renjie Gu",
-        "Rui Wang",
-        "Qingyi Guo",
-        "Xingguo Xu",
-        "Jianyu Qi",
-        "Puwei Lian",
-        "Songyun Wu",
-        "Xiaoping Zhang"
-      ],
-      "summary": "Tool-using language agents must complete valid requests while abstaining before unauthorized or irreversible state changes. On matched-pair abstention tasks, however, on-policy GRPO stalls in an asymmetric all-fail dead zone where most prompt groups carry zero advantage, abstention dominates all-fail trajectories, and ternary executable rewards trap mixed-failure groups between reward inversion and signal loss. We introduce AF-OPD, a two-stage on-policy self-distillation method pairing a lightwe",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33416v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33416v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33288",
-      "title": "ConvSeqBoost: A CNN-LSTM-AdaBoost Framework for Binary Respiratory Diagnosis-Label Prediction and Shortcut Auditing on ICBHI 2017",
-      "authors": [
-        "Jatin Gupta",
-        "Santosh Kumar",
-        "Ali Imam Abidi"
-      ],
-      "summary": "High performance on respiratory sound benchmarks may reflect demographic and recording-device patterns rather than clinically useful acoustic discrimination. We present and retrospectively audit Convolutional Sequential Boosting (ConvSeqBoost), a two-stage framework for binary diagnosis-label prediction on ICBHI 2017. A compact CNN-LSTM processes log-Mel spectrograms, and an AdaBoost meta-classifier combines its unhealthy-class probability with patient and recording metadata. We compare this fra",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33288v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33288v1",
-      "categories": [
-        "cs.LG",
-        "cs.SD"
-      ],
-      "comments": "29 pages, 9 figures, 17 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33094",
-      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
-      "authors": [
-        "Yijun Zhou",
-        "Torsten Hoefler",
-        "Benedikt Helgason"
-      ],
-      "summary": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reason about them, and write detailed reports. In contrast, artificial intelligence for analysing chest radiographs usually relies on specialised models, namely medical VLMs trained specifically on medical data and classifiers trained on labelled radiographs. Yet the latest frontier VLMs have not been co",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33094v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33094v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33050",
-      "title": "FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs",
-      "authors": [
-        "Qihong Lin",
-        "Jiang Liu",
-        "Zhi Zhou",
-        "Huabing Yan"
-      ],
-      "summary": "Recent work shows that the leading eigenspace of the full-parameter empirical Fisher matrix captures the steepest cross-layer update directions in large language models, enabling mechanistic curvature diagnosis and reinforcement-learning-free (RL-free) static weight editing. On half-trillion-parameter (550B) sparse Mixture-of-Experts (MoE) models, however, conventional iterative eigensolvers that preserve cross-layer coupling must repeatedly sweep all parameters and maintain tens of terabytes of",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33050v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33050v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "26 pages, 8 figures, 9 tables (18 pages main text + 8 pages appendix). Preprint",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.33016",
-      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
-      "authors": [
-        "Jiacheng Sang",
-        "Shicheng Liu",
-        "Marquita Ellis",
-        "Monica S. Lam"
-      ],
-      "summary": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabl",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.33016v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.33016v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32973",
-      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
-      "authors": [
-        "Md Saiful Arefin",
-        "S M Asiful Islam Saky",
-        "Mohammad Saiful Islam"
-      ],
-      "summary": "After deployment, deep learning risk models using electronic health record (EHR) time series may stop receiving laboratory panels, periods of monitoring or entire variables. Clean test performance does not show whether a frozen pipeline still ranks patients well or gives reliable risk probabilities. We present a pipeline-agnostic stress-testing protocol for such missingness shifts. Five removal-only operators delete recorded measurements over prespecified severity grids, the realized removal fra",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32973v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32973v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32957",
-      "title": "PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy",
-      "authors": [
-        "Ali Ataeemh Allami",
-        "Mustafa N. Mnati",
-        "Nawar S. Alseelawi",
-        "Faisal Alsaedi",
-        "Shahab Abdulla"
-      ],
-      "summary": "Applied behavior analysis (ABA) is an established treatment for neurodevelopmental conditions. Two barriers block data-driven clinical decision support in ABA: single-institution cohorts are too small to capture treatment heterogeneity, and privacy regulations restrict the pooling of behavioral records. We introduce PBFL-OP (Personalized Behavioral Federated Learning for Outcome Prediction), a federated learning system that predicts skill acquisition rate and classifies Discrete Trial Training (",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32957v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32957v1",
-      "categories": [
-        "cs.LG",
-        "cs.CR"
-      ],
-      "comments": "23 pages, 4 figures, 7 tables. Simulation study on a synthetic five-site cohort. Code and saved results: https://github.com/aaallami/PBFL-OP",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32820",
-      "title": "Ensemble Learning Outperforms BioPathNet in Knowledge Graph-Based Gene Prediction for Progeroid Aging Models, Neurodegenerative, and Monogenic Metabolic Disorders",
-      "authors": [
-        "Abolfazl Alipour"
-      ],
-      "summary": "Biomedical knowledge graphs rank candidate disease genes, yet random edge splits can inflate performance through memorization, gene popularity, and information leakage. Such evaluations measure profile completion rather than prediction for an unseen disease. We evaluated gene ranking under disease holdout, withholding each target disease, close relatives, and related labels from training while retaining phenotype context. The primary cohort comprised segmental progeroid aging models, neurodegene",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32820v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32820v1",
-      "categories": [
-        "q-bio.GN",
-        "q-bio.QM"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32705",
-      "title": "PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models",
-      "authors": [
-        "Tien Dang",
-        "Truong-Son Hy"
-      ],
-      "summary": "Whole-slide images (WSIs) in computational pathology contain tens of thousands of tissue patches, far exceeding what contemporary multimodal large language models (MLLMs) can process within a practical memory and compute budget. Existing slide-level vision-language models pass a variable number of visual tokens proportional to the input patch count into the language model, directly coupling the inference cost to slide size. We propose PathMambaVLM, a Mamba-based encoder that compresses an arbitr",
-      "published": "2026-12-20",
-      "publishedDate": {
-        "iso": "2026-12-20",
-        "year": 2026,
-        "month": 12,
-        "day": 20
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32705v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32705v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32645",
-      "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
-      "authors": [
-        "Anwen Huang",
-        "Jessica Dai",
-        "Augusto Garcia-Agundez",
-        "Catherine Nasrallah",
-        "Sarah J. Pollet",
-        "Sara G. Murray",
-        "Jinoos Yazdany",
-        "Irene Y. Chen"
-      ],
-      "summary": "AI scribes are widely deployed in health systems, but how their drafted notes differ from what clinicians intended, which we call discrepancies, remains understudied. Clinician feedback provided at the point of care is a direct but sparse and voluntary source of information for evaluation, while the edits clinicians make to AI-drafted notes are available at scale. We analyzed clinician feedback (483 texts) and edits (50,425 encounters, 37,592 edited) to AI-drafted notes at the University of Cali",
-      "published": "2026-12-19",
-      "publishedDate": {
-        "iso": "2026-12-19",
-        "year": 2026,
-        "month": 12,
-        "day": 19
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32645v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32645v1",
-      "categories": [
-        "cs.CY",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "comments": "42 pages, 4 figures, 1 table; includes supplementary appendix",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32625",
-      "title": "Concept-Level Scaling Laws For Medical Text-to-Image Generative Models",
-      "authors": [
-        "Stefania Moroianu",
-        "Magdalini Paschali",
-        "Dennis Hein",
-        "Malte Jensen",
-        "Mehdi Cherti",
-        "Jenia Jitsev",
-        "Roxana Daneshjou",
-        "Curtis Langlotz",
-        "Christian Bluethgen",
-        "Akshay Chaudhari"
-      ],
-      "summary": "Text-to-image models may help address data scarcity in medical imaging, but must learn findings from the same limited, imbalanced data they are meant to supplement. A chest radiograph can show multiple findings (concepts) with prevalences differing more than tenfold. How much training each concept needs is unknown. We present, to our knowledge, the first concept-level scaling laws for medical text-to-image generation. We define concept exposure as the number of images showing a concept seen duri",
-      "published": "2026-12-19",
-      "publishedDate": {
-        "iso": "2026-12-19",
-        "year": 2026,
-        "month": 12,
-        "day": 19
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32625v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32625v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.32586",
-      "title": "Fractal learning resolves tumor microenvironments across spatial scales",
-      "authors": [
-        "Song Wang",
-        "Konstantinos Tsingas",
-        "Mufan Qiu",
-        "Qi Long",
-        "Tianlong Chen"
-      ],
-      "summary": "Multiplexed imaging captures the molecular heterogeneity of complex tissue structures across biological scales. Most computational methods depend on cell segmentation or analyze tissue at a single scale, obscuring how fine molecular patterns relate to broader spatial neighborhoods and tissue phenotypes. Here we present FractalTME, a segmentation-free, self-supervised generative model that uses fractal learning to recursively reconstruct nested image regions, linking subcellular distributions to ",
-      "published": "2026-12-19",
-      "publishedDate": {
-        "iso": "2026-12-19",
-        "year": 2026,
-        "month": 12,
-        "day": 19
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.32586v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32586v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "40 pages, 5 figures, 8 extended data figures",
       "arxivVersion": "v1"
     }
   ]

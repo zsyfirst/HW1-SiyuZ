@@ -14,11 +14,38 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2026-12-25T04:20:23.919Z",
-  "fetchedAt": "2026-12-25T04:20:23.919Z",
+  "lastUpdated": "2026-12-26T04:19:41.481Z",
+  "fetchedAt": "2026-12-26T04:19:41.481Z",
   "totalPapers": 30,
-  "newPapers": 15,
+  "newPapers": 1,
   "papers": [
+    {
+      "arxivId": "2612.41423",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "authors": [
+        "Mika Littor",
+        "Aakanksha Naik",
+        "Eric Horvitz",
+        "Tom Hope"
+      ],
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut",
+      "published": "2026-12-24",
+      "publishedDate": {
+        "iso": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.41423v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41423v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DL"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.41344",
       "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
@@ -806,33 +833,6 @@
         "cs.AI"
       ],
       "comments": "32 pages (9 pages main text, 18 pages appendix), 8 figures. Preprint",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.35202",
-      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
-      "authors": [
-        "Fiza Pathan",
-        "Sudhanshu Kakkar",
-        "Azizul Haque",
-        "Prajakta Belsare",
-        "Moh Khalid Hasan"
-      ],
-      "summary": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These days I'm doing much better.\" Despite several signs of distress, the writer describes improvement. A model relying on such signs may flag this person while missing others still struggling. To our knowledge, there is hardly any dataset in the literature that records whether a narr",
-      "published": "2026-12-21",
-      "publishedDate": {
-        "iso": "2026-12-21",
-        "year": 2026,
-        "month": 12,
-        "day": 21
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.35202v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.35202v1",
-      "categories": [
-        "cs.LG",
-        "cs.HC"
-      ],
-      "comments": "",
       "arxivVersion": "v1"
     }
   ]

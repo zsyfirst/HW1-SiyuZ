@@ -14,11 +14,429 @@
     "category": "Biomedical AI",
     "category_name": "Biomedical & Health AI Research"
   },
-  "lastUpdated": "2027-01-01T05:03:27.913Z",
-  "fetchedAt": "2027-01-01T05:03:27.913Z",
+  "lastUpdated": "2027-01-02T04:37:16.729Z",
+  "fetchedAt": "2027-01-02T04:37:16.729Z",
   "totalPapers": 30,
-  "newPapers": 0,
+  "newPapers": 15,
   "papers": [
+    {
+      "arxivId": "2612.51114",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "authors": [
+        "Zikun Wan",
+        "Pengcheng Qiu",
+        "Jiaen You",
+        "Hanyong Sun",
+        "Yanfeng Wang",
+        "Ya Zhang",
+        "Weidi Xie",
+        "Taihua Yang",
+        "Chaoyi Wu"
+      ],
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-St",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.51114v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.51114v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comments": "39 pages, 10 figures, 9 supplementary tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.51038",
+      "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+      "authors": [
+        "Aahlad Puli",
+        "Shreyas Bhave",
+        "Mark Goldstein",
+        "Mert Ketenci",
+        "Pierre Elias",
+        "Sumit Chopra",
+        "Glenn Fishman",
+        "Stuart Katz",
+        "John Dodson",
+        "Yindalon Aphinyanaphongs",
+        "Hao Zhang",
+        "Carmel Pe'er",
+        "Shalmali Joshi",
+        "Noémie Elhadad",
+        "Adler Perotte",
+        "Rajesh Ranganath"
+      ],
+      "summary": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may limit performance when the underlying assumptions do not hold. We introduce COronary heart Disease r",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.51038v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.51038v1",
+      "categories": [
+        "cs.LG",
+        "stat.AP"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.51005",
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "authors": [
+        "Xin Xing",
+        "William Gasper",
+        "Zhikai Chi",
+        "Megan B. Wachsmann",
+        "Matteo Ligorio",
+        "Dario Ghersi"
+      ],
+      "summary": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&amp;E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal ca",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.51005v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.51005v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50801",
+      "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
+      "authors": [
+        "Pedram Fard",
+        "Jiazi Tian",
+        "Cameron Cagan",
+        "Chirag J. Patel",
+        "Hossein Estiri"
+      ],
+      "summary": "Language models that estimate clinical risk can name outcomes that evidence does not support. We evaluated graph-in-the-loop, in which knowledge-graph edges compatible with a patient's record define the candidate answers, an empty set triggers abstention, and code attaches the citations of the selected edge. On a synthetic benchmark of environmental exposure risk, graph-in-the-loop produced no graph-unsupported outcomes among 200 exposed patients at 12 and 31 billion parameters, against 15-17% f",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50801v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50801v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comments": "16 pages, 5 figures",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50537",
+      "title": "Signal Distortion, ST-Segment Bias, and Waveform Adaptation in Simultaneous Wearable Smartwatch and 12-Lead Electrocardiograms",
+      "authors": [
+        "Sagnik De",
+        "Anil Kumar Gupta"
+      ],
+      "summary": "Consumer wearable smartwatches record single-lead (Lead I) ECGs, whereas reference algorithms rely on diagnostic 12-lead recorders. To quantify the resulting signal gap, this study analyzes 647 thirty-second Garmin Venu 3 Lead I tracings (128 Hz) recorded simultaneously with Mason-Likar 12-lead ECGs (500 Hz) from 32 healthy adults at rest before and after exercise, yielding 601 aligned pairs without clinician-adjudicated diagnoses. Cross-spectral analysis characterizes the effective passband; be",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50537v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50537v1",
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "comments": "16 pages, 6 figures, 5 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50454",
+      "title": "Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes",
+      "authors": [
+        "Zhiyu Liu",
+        "Xinyu Yang"
+      ],
+      "summary": "A clinical prediction system can assign higher 14-day than 6-month mortality to the same patient even when predicted risks never fall as severity worsens. We evaluated two within-patient checks -- directional reversals and incompatible nested-outcome probabilities -- across seven model families: linear, sign-constrained and spline logistic regression, unconstrained and monotone gradient-boosted trees, and two tabular foundation models (TabPFN-3.5 and TabICL-v2). In the International Stroke Trial",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50454v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50454v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comments": "16 pages, 5 figures, 6 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50444",
+      "title": "Accurate imputations can yield biased statistical estimates",
+      "authors": [
+        "Roy Seo",
+        "Minseo Kim",
+        "Eun-Sol Kim",
+        "for the Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "summary": "Imputation is often evaluated through pointwise reconstruction error, although scientific inference depends on statistical properties of completed data. We benchmarked seven methods using 116,381 neuropsychological assessment visits across four datasets and 36 missingness settings. ReMasker achieved the lowest mean squared error in 34 settings, whereas a conditional diffusion model achieved the lowest continuous ranked probability score and feature-wise Wasserstein distance in all 36. The method",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50444v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50444v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "comments": "27 pages, 4 figures, 3 tables, with supplementary materials",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50407",
+      "title": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "authors": [
+        "Pranshu Jena",
+        "Umesh C. Pati",
+        "Pankaj Kumar Sa"
+      ],
+      "summary": "The two-stage segmentation and classification frameworks often yield crisp-boundary predictions that limit the ability of CNNs to address inter-class similarity and intra-class variability, as well as morphological feature-based tumor-class overlap, in brain tumor MRI. This remains susceptible to majority-class bias and dataset-specific overfitting, which collectively undermine its generalizability in clinically heterogeneous scenarios. To address this gap, our work proposes a morphologically fu",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50407v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50407v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50256",
+      "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
+      "authors": [
+        "César Acebes",
+        "Abdel Hakim Moustafa",
+        "Maite Garcia",
+        "Adrian Galdran",
+        "Oscar Camara"
+      ],
+      "summary": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Multiclass Anatomical Coronary Segmentation 18-segment) dataset, which provides continuous, topologically accurate lumen re-annotations for 40 coronary computed tomography angiography (CCTA) volumes from ",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50256v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50256v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "Under review pre-print",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50210",
+      "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+      "authors": [
+        "Yufeng Jiang",
+        "Mengfan Li",
+        "Ge Ren",
+        "Yuanpeng Zhang",
+        "Fan Zhang",
+        "Qingpei Lai",
+        "Yao Lu",
+        "Tian Li",
+        "Xuan Zheng",
+        "Yong Yin",
+        "Haonan Xiao",
+        "Shuai Mu",
+        "Xinzhi Teng",
+        "Jing Cai"
+      ],
+      "summary": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transf",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50210v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50210v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "eess.IV"
+      ],
+      "comments": "38 pages (26 pages main text and 12 pages supplementary material), 6 figures, 9 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50131",
+      "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+      "authors": [
+        "A. F. M. Farhad",
+        "Sukanta Nath",
+        "Dipta Dhar",
+        "Md Sadman Hafiz"
+      ],
+      "summary": "Large language models (LLMs) are increasingly proposed as diagnostic assistants in industrial automation, yet their ability to execute deterministic physical rules remains insufficiently evaluated at the reasoning-step level. This study addresses fine-grained fault diagnosis using the AI4I 2020 benchmark dataset, covering five machine failure modes with differing arithmetic complexity. We propose a five-stage waterfall verification framework: rule coverage, value extraction, computation, thresho",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50131v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50131v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.50057",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Ning Zhang",
+        "Yu Qiu",
+        "Chenhui Wang",
+        "Xiaoyu Yue",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Yixiao Ge"
+      ],
+      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to match evolving learning needs. We present RoboLesson, a closed-loop learning sy",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.50057v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.50057v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comments": "",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.49801",
+      "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+      "authors": [
+        "Sushant Mehta",
+        "Edwin Chen"
+      ],
+      "summary": "Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work. We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric. On Dayjob, Surge's benchmark of long wo",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.49801v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.49801v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "comments": "11 pages, 8 figures, 4 tables",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.49664",
+      "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+      "authors": [
+        "Ali Rahbar",
+        "Shahdad Kompani"
+      ],
+      "summary": "Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference. We compare four kinds of first lessons on the same trial summaries, with equal numbers of examples and training steps. Where lessons need labels, a larger model wrote them, except for one lesson on p-values that code ",
+      "published": "2026-12-31",
+      "publishedDate": {
+        "iso": "2026-12-31",
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.49664v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.49664v1",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "comments": "12 pages, 3 figures, 8 tables. Code and data: https://github.com/jarkeeper/models-need-degrees",
+      "arxivVersion": "v1"
+    },
+    {
+      "arxivId": "2612.49431",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "authors": [
+        "Giuliano Lorenzoni",
+        "Paulo Alencar",
+        "Donald Cowan"
+      ],
+      "summary": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discr",
+      "published": "2026-12-30",
+      "publishedDate": {
+        "iso": "2026-12-30",
+        "year": 2026,
+        "month": 12,
+        "day": 30
+      },
+      "arxivUrl": "http://arxiv.org/abs/2612.49431v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.49431v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "comments": "8 pages, 3 figures, 3 tables. Accepted at IEEE BigData 2026",
+      "arxivVersion": "v1"
+    },
     {
       "arxivId": "2612.48856",
       "title": "FidOpt: A frictionless research exchange for biomedical imaging",
@@ -427,399 +845,6 @@
         "cs.AI"
       ],
       "comments": "Accepted at ICLR 2027. 60 pages, 7 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.47026",
-      "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
-      "authors": [
-        "Ankita Agarwal"
-      ],
-      "summary": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in whi",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.47026v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.47026v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "4 pages, 2 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46991",
-      "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
-      "authors": [
-        "Yiyang Chen",
-        "Siyuan Du",
-        "Yanfeng Wang",
-        "Ya Zhang",
-        "Jiangchao Yao"
-      ],
-      "summary": "Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging. Existing approaches primarily predict medication combinations, while the integration of disease-specific medical knowledge into sequential prescription revision remains less explored. To address these limitations, we propose Stepwise Credit for Optimizing Regimen Edits (SCORE), a knowledge-guided reinforcement learning framework that integrates longitudinal patient representations ",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46991v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46991v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "10 pages, 7 figures, 7 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46970",
-      "title": "Self-improving AI successfully performs spine interventions",
-      "authors": [
-        "Blanca Inigo",
-        "Michelle Song",
-        "Zeli Ma",
-        "Samuel Blake",
-        "Jain Amit",
-        "Axel Krieger",
-        "Mathias Unberath"
-      ],
-      "summary": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and con",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46970v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46970v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46883",
-      "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
-      "authors": [
-        "Diyari Mohammed Salih"
-      ],
-      "summary": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (an unknown class) for the same trained classifier, on six public datasets of electrocardiograms, hum",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46883v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46883v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "comments": "10 pages, 7 figures, 8 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46871",
-      "title": "Higher Order Quantum Boltzmann Machines",
-      "authors": [
-        "Mark Seebode",
-        "Shivang Arora",
-        "Claudia Linnhoff-Popien",
-        "David Bucher",
-        "Jonas Stein"
-      ],
-      "summary": "Quantum Boltzmann Machines (QBMs) generalize classical energy-based models by replacing classical energy functions with parameterized quantum Hamiltonians. Existing QBM approaches commonly increase expressivity by adding hidden units, but this directly increases the required number of qubits and is therefore challenging for early fault-tolerant quantum computing architectures. Early work on classical Boltzmann machines by Sejnowski suggested an alternative route, showing that higher-order intera",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46871v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46871v1",
-      "categories": [
-        "quant-ph",
-        "cs.LG"
-      ],
-      "comments": "18 pages, 9 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46860",
-      "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
-      "authors": [
-        "Boshra Khajehpiri",
-        "Fiona C. Baker",
-        "Massimiliano de Zambotti",
-        "Eric Granger",
-        "Mohamad Forouzanfar"
-      ],
-      "summary": "Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost. We study this systematically across seven clinical and demographic tasks in ~16,000 subjects from four National Sleep Research Resource cohorts, using a pretrained SleepFM encoder with ",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46860v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46860v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "comments": "Under peer review",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46770",
-      "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
-      "authors": [
-        "Sangzin Ahn"
-      ],
-      "summary": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and p",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46770v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46770v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "comments": "19 pages (13 pages main text, 6 pages supplementary information), 6 figures, 2 main tables, 8 supplementary tables; code and derived results at https://github.com/mahlernim/llm-disease-perspectives",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46607",
-      "title": "TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data",
-      "authors": [
-        "Nazia Nafis",
-        "Raffaele Marchesi",
-        "Alvaro Martinez-Perez",
-        "Maria-Cruz Villa-Uriol",
-        "Venet Osmani"
-      ],
-      "summary": "We introduce TACTdiff, a latent diffusion model that decodes each variable type through a dedicated output head, preserves temporal coherence, and uses group conditioning to generate either full synthetic populations or specific demographic groups. We benchmarked it against five baselines on three clinical cohorts (Sepsis, Hypotension, eICU) and two non-clinical datasets, evaluating fidelity, privacy, downstream utility, fairness and bias mitigation. TACTdiff achieved the lowest Wasserstein dist",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46607v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46607v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "comments": "46 pages (including both main and supplementary)",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46573",
-      "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
-      "authors": [
-        "Ryan Kim",
-        "Euijong Jung",
-        "Sang Lee"
-      ],
-      "summary": "Drug development objectives define which scientific questions must be answered and what evidence can support the next research action. We introduce DrugArc, an oncology-led benchmark of 191 research tasks spanning seven areas of therapeutic discovery and development. Tasks require evidence acquisition, quantitative analysis, biological or clinical interpretation, and, where appropriate, a justified next research action. Task-specific rubrics distinguish graded scientific performance, Criterion S",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46573v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46573v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "22 pages, including appendix",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46472",
-      "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
-      "authors": [
-        "Xinyuan Hu",
-        "Liang Zhang",
-        "Han Zhang",
-        "Bingxue Du",
-        "Bei Zhu",
-        "Xuehao Gao",
-        "Tao Wei",
-        "Shijie Zhao",
-        "Junwei Han"
-      ],
-      "summary": "Electroencephalography abnormalities can manifest as transient waveform changes or sustained rhythmic alterations, requiring representations that capture both temporal morphology and spectral structure. Auxiliary reconstruction can help preserve this information, but pointwise errors do not distinguish perturbations according to their effects on temporal and spectral statistics. We propose Bio-MATR, a Bio-rhythmic Masked Attention and Temporal Reconstruction framework that uses an asymmetric arc",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46472v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46472v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46307",
-      "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
-      "authors": [
-        "Siddhant Ujjain",
-        "Vaibhav Kagathara",
-        "Pooja Singh",
-        "Tapan Gandhi",
-        "Sandeep Kumar"
-      ],
-      "summary": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Spatio-Temporal Bipartite Transformer that represents electrodes as node tokens an",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46307v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46307v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "comments": "",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46172",
-      "title": "Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data",
-      "authors": [
-        "Sohaib Sulman",
-        "Akhtar Jamil",
-        "Muhammad Atif Saeed",
-        "Alaa Ali Hameed",
-        "Roland Aydin"
-      ],
-      "summary": "Background: Diabetic macular edema (DME) is defined by retinal thickening on optical coherence tomography (OCT). Spectralis devices record a near-infrared (IR) fundus image with every OCT scan, which allows measuring how much thickness information the IR image carries. Methods: A controlled benchmark was built on public OLIVES data (87 patients, 3,038 eye-visits, 759 with clinical central subfield thickness, CST). Thickness maps extracted automatically from the paired OCT volumes, refined to sec",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46172v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46172v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "15 pages, 7 figures",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46131",
-      "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
-      "authors": [
-        "Thanadon Piboonthummasak"
-      ],
-      "summary": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), L",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46131v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46131v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "comments": "19 pages, 13 figures, 10 tables. Code and results: https://github.com/Sporkboys/medsam-vessel-generalization",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.46051",
-      "title": "vNeuro: Foundation for EEG Vision Models",
-      "authors": [
-        "Zihang Wang",
-        "Kaixin Deng",
-        "Jathurshan Pradeepkumar",
-        "Haohui Jia",
-        "Youhua Shi",
-        "Peng Chen",
-        "Takashi Matsubara",
-        "Mohamed Wahib",
-        "Yasuko Matsubara",
-        "Yasushi Sakurai",
-        "Xu Cao",
-        "Zheng Chen"
-      ],
-      "summary": "EEG foundation models are typically pretrained from scratch on large corpora of neural recordings. Yet experienced clinical neurophysiologists interpret EEG largely by visual inspection, recognizing spikes, rhythmic bursts, and time-frequency patterns by eye. This raises the question of whether representations learned from natural visual data can be reused for EEG. We introduce vNeuro, a framework that adapts a frozen, video-pretrained V-JEPA 2.1 encoder to EEG through a lightweight trainable in",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.46051v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.46051v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "comments": "24 pages, 6 figures, 11 tables",
-      "arxivVersion": "v1"
-    },
-    {
-      "arxivId": "2612.45971",
-      "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
-      "authors": [
-        "Dae Hyeon Choe",
-        "Eunji Lim",
-        "Woojin Lee",
-        "Taejoon Park"
-      ],
-      "summary": "Hand detection and tracking in egocentric video are crucial for medical applications such as surgery and emergency care. However, challenges such as noisy labels, occlusions, and rapid hand movements can hinder model performance. This study proposes God-Hand, an efficient hand-tracking framework using a glove classifier, real-time object detection, and multi-object tracking. A uniform video downsampling method reduces computation, while a Box Trimmer handles noisy annotations. Our method ranked ",
-      "published": "2026-12-29",
-      "publishedDate": {
-        "iso": "2026-12-29",
-        "year": 2026,
-        "month": 12,
-        "day": 29
-      },
-      "arxivUrl": "http://arxiv.org/abs/2612.45971v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.45971v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "comments": "15 pages including appendix, 5 figures, 9 tables. First place in the hand-tracking task of the MICCAI 2025 Trauma THOMPSON Challenge. Code: https://github.com/dablro12/GodHand",
       "arxivVersion": "v1"
     }
   ]
